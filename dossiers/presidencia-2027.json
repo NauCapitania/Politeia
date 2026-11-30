@@ -1627,6 +1627,40 @@
  ],
  "claims": [
   {
+   "id": "cl2027_fagundes_apoio_marinho",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Wellington Fagundes",
+   "position": "Rogério Marinho",
+   "statement": "Declarou apoio a Rogério Marinho na disputa pelo comando do Senado, segundo o Diário do Poder. A declaração não comprova voto na eleição secreta.",
+   "claim_type": "declaration",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://diariodopoder.com.br/coluna-claudio-humberto/alcolumbre-conta-com-6-votos-da-oposicao-para-se-reeleger-mas-os-senadores-nao-confirmam",
+     "outlet": "Diário do Poder (Cláudio Humberto)",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_azambuja_apoio_marinho",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Reinaldo Azambuja",
+   "position": "Rogério Marinho",
+   "statement": "Declarou apoio a Rogério Marinho e defendeu uma candidatura única da oposição, segundo o Diário do Poder. A declaração não comprova voto na eleição secreta.",
+   "claim_type": "declaration",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://diariodopoder.com.br/coluna-claudio-humberto/alcolumbre-conta-com-6-votos-da-oposicao-para-se-reeleger-mas-os-senadores-nao-confirmam",
+     "outlet": "Diário do Poder (Cláudio Humberto)",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
    "id": "cl2027_marinho_impeachment",
    "topic": "impeachment_stf",
    "subject_label": "Rogério Marinho",
