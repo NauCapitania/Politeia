@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-11-28",
+ "as_of": "2026-11-30",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1174,6 +1174,72 @@
      "url": "https://oglobo.globo.com/blogs/bela-megale/post/2026/11/liquidante-do-master-acusa-governo-do-df-de-tentar-ressarcir-brb-duas-vezes-pelo-mesmo-prejuizo.ghtml",
      "outlet": "O Globo (Bela Megale)",
      "date": "2026-11-28",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_31",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-28",
+    "text": "Na 11ª fase da Operação Compliance Zero, a PF confirma o cumprimento de mandado de prisão preventiva expedido pelo STF por descumprimento de cautelares. O g1 identifica o preso como Augusto Lima, ex-sócio de Daniel Vorcaro. Segundo o Valor, Fachin enviará ao plenário a decisão que autorizou a operação; a remessa pontual não transfere o caso inteiro ao colegiado.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-deflagra-11a-fase-da-operacao-compliance-zero",
+     "outlet": "Polícia Federal",
+     "date": "2026-11-28",
+     "kind": "official"
+    },
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/28/pf-prende-augusto-lima-ex-socio-do-master-por-descumprimento-de-medidas-cautelares.ghtml",
+     "outlet": "g1",
+     "date": "2026-11-28",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://valor.globo.com/politica/noticia/2026/11/28/fachin-enviara-ao-plenario-decisao-que-autorizou-operacao-da-pf-contra-augusto-lima-ex-socio-de-vorcaro.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-11-28",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_32",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-30",
+    "text": "Segundo O Globo, ministros do STF têm levado processos de repercussão política ao plenário virtual em meio à crise interna do caso Master. A reportagem não informa que os relatórios do caso já tenham sido pautados.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/stf-concentra-julgamentos-polemicos-no-plenario-virtual-para-tentar-aplacar-crise-em-meio-ao-caso-master.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_33",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-30",
+    "text": "O Globo relata que mensagens de Vorcaro obtidas pela PF mencionam Davi Alcolumbre, Ciro Nogueira e Rodrigo Pacheco como convidados para um evento em 2023. Os três negaram ter comparecido. A menção não comprova presença ou ilícito.",
+    "status": "press_report",
+    "track": "senado"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/11/turma-relevante-pra-mim-a-lista-do-cabare-halloween-de-vorcaro-no-madame-sata.ghtml",
+     "outlet": "O Globo (coluna de Malu Gaspar)",
+     "date": "2026-11-30",
      "kind": "press_report"
     }
    ]
