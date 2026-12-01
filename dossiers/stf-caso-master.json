@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1239,6 +1239,90 @@
     {
      "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/11/turma-relevante-pra-mim-a-lista-do-cabare-halloween-de-vorcaro-no-madame-sata.ghtml",
      "outlet": "O Globo (coluna de Malu Gaspar)",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_34",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-27",
+    "text": "Segundo a CartaCapital, Edson Fachin rejeitou um habeas corpus que pedia acesso público irrestrito aos relatórios da PF sobre ministros do STF no caso Master. O despacho considerou inadequado o uso de habeas corpus para esse pedido.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cartacapital.com.br/cartaexpressa/fachin-rejeita-pedido-para-conceder-acesso-publico-irrestrito-a-relatorios-do-caso-master/",
+     "outlet": "CartaCapital",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_35",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-30",
+    "text": "Em entrevista à GloboNews, o senador Alessandro Vieira (MDB-SE) disse ter pedido ao STF e à PGR acesso às versões originais dos relatórios da PF. Defendeu a abertura de investigação e a instalação de uma CPI, sem anunciar que ela tenha sido instalada.",
+    "status": "press_report",
+    "track": "senado"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml",
+     "outlet": "g1",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_36",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-30",
+    "text": "Segundo g1 e CNN Brasil, a PF concluiu a frente da Operação Compliance Zero sobre a suposta estrutura de espionagem e intimidação e enviou o relatório final ao STF, com o indiciamento de Daniel Vorcaro e outras 13 pessoas. Indiciamento não equivale a denúncia nem a condenação.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/11/30/pf-indicia-vorcaro-e-outras-13-pessoas-no-inquerito-da-turma.ghtml",
+     "outlet": "g1",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-pela-segunda-vez-no-caso-master-veja-proximos-passos/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_37",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-11-30",
+    "text": "Edson Fachin disse esperar que o plenário do STF decida ainda em 2026 se a relatoria do caso Master volta a André Mendonça ou recebe outro encaminhamento. A declaração não fixa data nem anuncia decisão sobre a relatoria.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-11-30",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.oliberal.com/politica/fachin-stf-tera-definicao-ainda-neste-ano-sobre-novo-relator-do-caso-master-1.1199935",
+     "outlet": "Estadão Conteúdo (O Liberal)",
      "date": "2026-11-30",
      "kind": "press_report"
     }
