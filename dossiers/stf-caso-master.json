@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -542,11 +542,11 @@
    "id": "status_pgr",
    "kind": "current_status",
    "payload": {
-    "title": "PGR analisa 4 relatórios da PF",
+    "title": "PGR pede complementação dos 4 relatórios da PF",
     "received_on": "2026-11-23",
     "deadline_days": 15,
     "deadline_estimate": "2026-12-08",
-    "deadline_note": "A PGR ainda não anunciou data para se manifestar, segundo a CNN Brasil. A Itatiaia informa que o prazo de 15 dias dado por Fachin é impróprio: o descumprimento não gera sanção automática. A data de 8 de dezembro é uma estimativa do Politeia em dias corridos.",
+    "deadline_note": "Segundo o g1, a PGR pediu a Fachin a complementação dos relatórios, o que não equivale a pedir abertura de inquérito. Não há nova data confirmada para uma manifestação de mérito. A Itatiaia informa que o prazo original de 15 dias é impróprio: o descumprimento não gera sanção automática. A data de 8 de dezembro é uma estimativa do Politeia em dias corridos para o prazo original.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -586,6 +586,12 @@
      "url": "https://www.itatiaia.com.br/politica/pgr-recebe-quatro-relatorios-da-pf-sobre-ministros-do-stf-no-caso-master/",
      "outlet": "Itatiaia",
      "date": "2026-11-23",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-01",
      "kind": "press_report"
     }
    ]
@@ -1324,6 +1330,114 @@
      "url": "https://www.oliberal.com/politica/fachin-stf-tera-definicao-ainda-neste-ano-sobre-novo-relator-do-caso-master-1.1199935",
      "outlet": "Estadão Conteúdo (O Liberal)",
      "date": "2026-11-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_38",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-01",
+    "text": "Segundo o g1, a PGR pediu a Edson Fachin a complementação dos quatro relatórios da PF que mencionam Alexandre de Moraes, Dias Toffoli, Kassio Nunes Marques e André Mendonça. O pedido não é uma decisão sobre abertura de inquérito.",
+    "status": "official_reported",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_39",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-01",
+    "text": "Segundo a Revista Oeste, a defesa de Daniel Vorcaro pediu ao ministro Gilmar Mendes a soltura do banqueiro. O pedido da defesa não equivale a uma decisão judicial.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://revistaoeste.com/no-ponto/vorcaro-apela-a-gilmar-para-obter-soltura/",
+     "outlet": "Revista Oeste",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_40",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-01",
+    "text": "A defesa de Daniel Vorcaro criticou o novo indiciamento no inquérito da «Turma» e chamou de fictícia a suposta organização criminosa, segundo o Valor Econômico.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://valor.globo.com/financas/noticia/2026/12/01/defesa-de-vorcaro-do-master-critica-novo-indiciamento-e-diz-que-suposta-organizacao-criminosa-e-ficticia.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_41",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-01",
+    "text": "A PF afirma que Augusto Lima, ex-CEO do Banco Master, mantinha uma suposta milícia privada com policiais militares da Bahia para intimidar desafetos, segundo o g1. A alegação é da investigação, não uma conclusão judicial.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/augusto-lima-ex-ceo-do-master-mantinha-milicia-privada-com-pms-da-bahia-para-intimidar-desafetos-diz-pf.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_42",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-01",
+    "text": "Segundo o g1, a PF alega que Augusto Lima continuou a comandar seis empresas mesmo após uma proibição judicial. A reportagem descreve o entendimento da PF.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/ex-ceo-do-master-augusto-lima-comandava-seis-empresas-mesmo-apos-proibicao-aponta-pf.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_43",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "O UOL noticiou críticas da PGR ao trabalho da PF nos relatórios que envolvem dez ministros do STF. A reportagem não indica decisão de reabrir os seis relatórios já arquivados por Fachin.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/caso-master-pgr-critica-a-pf-e-abre-brecha-em-relatorios-dos-10-ministros.htm",
+     "outlet": "UOL",
+     "date": "2026-12-02",
      "kind": "press_report"
     }
    ]
