@@ -1506,8 +1506,8 @@
    "id": "tl_master_47",
    "kind": "timeline_event",
    "payload": {
-    "date": "2026-12-02",
-    "text": "Em depoimento à PF de 30 de setembro, obtido pelo SBT News, Daniel Vorcaro negou que pretendesse fugir do país e disse que a viagem aos Emirados Árabes era para fechar a venda do Master. É a versão do investigado.",
+    "date": "2026-09-30",
+    "text": "Em depoimento à PF de 30 de setembro, cuja gravação o SBT News obteve e divulgou em 2 de dezembro, Daniel Vorcaro negou que pretendesse fugir do país e disse que a viagem aos Emirados Árabes era para fechar a venda do Master. É a versão do investigado.",
     "status": "press_report",
     "track": "caso"
    },
@@ -1525,7 +1525,7 @@
    "kind": "timeline_event",
    "payload": {
     "date": "2026-12-02",
-    "text": "Segundo o Poder360, Daniel Vorcaro afirmou à PF que a expressão «dar um sacode», em mensagens sobre dois ex-funcionários de uma embarcação, tinha sentido figurado e negou ter ordenado violência. É a versão do investigado.",
+    "text": "Em depoimento à PF divulgado pelo Metrópoles e noticiado pelo Poder360 em 2 de dezembro (data da divulgação, não do depoimento), Daniel Vorcaro afirmou que a expressão «dar um sacode», em mensagens sobre dois ex-funcionários de uma embarcação, tinha sentido figurado e negou ter ordenado violência. É a versão do investigado.",
     "status": "press_report",
     "track": "caso"
    },
