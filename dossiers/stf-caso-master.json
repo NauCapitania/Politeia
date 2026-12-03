@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -546,7 +546,7 @@
     "received_on": "2026-11-23",
     "deadline_days": 15,
     "deadline_estimate": "2026-12-08",
-    "deadline_note": "Segundo o g1, a PGR pediu a Fachin a complementação dos relatórios, o que não equivale a pedir abertura de inquérito. Não há nova data confirmada para uma manifestação de mérito. A Itatiaia informa que o prazo original de 15 dias é impróprio: o descumprimento não gera sanção automática. A data de 8 de dezembro é uma estimativa do Politeia em dias corridos para o prazo original.",
+    "deadline_note": "Segundo o g1, a PGR pediu a Fachin a complementação dos relatórios, o que não equivale a pedir abertura de inquérito. Não há nova data confirmada para uma manifestação de mérito. A Itatiaia informa que o prazo original de 15 dias é impróprio: o descumprimento não gera sanção automática. A data de 8 de dezembro é uma estimativa do Politeia em dias corridos para o prazo original. Segundo o JusConsulta, como o ano judiciário do STF termina em 18 de dezembro e o recesso vai até 6 de fevereiro de 2027, a complementação dificilmente chega antes do recesso; é uma avaliação do veículo.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -592,6 +592,12 @@
      "url": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
      "outlet": "g1",
      "date": "2026-12-01",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.jusconsulta.com.br/noticias/pgr-pede-a-pf-relatorios-mais-completos-sobre-ministros-do-stf",
+     "outlet": "JusConsulta",
+     "date": "2026-12-03",
      "kind": "press_report"
     }
    ]
@@ -1439,6 +1445,96 @@
      "outlet": "UOL",
      "date": "2026-12-02",
      "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_44",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "Segundo a CNN Brasil, Edson Fachin levou ao plenário virtual do STF a prisão preventiva de Augusto Lima, ex-sócio de Daniel Vorcaro; o julgamento vai de 11 a 18 de dezembro e decide se a prisão é mantida ou revogada.",
+    "status": "official_reported",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/stf-julgara-prisao-de-augusto-lima-ex-socio-do-master-em-11-de-dezembro/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-02",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_45",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "Segundo O Tempo, Paulo Gonet se manifestou a favor de prorrogar por 60 dias o inquérito da PF sobre o «Projeto DV», suposta campanha com influenciadores contra o Banco Central atribuída a Daniel Vorcaro. A decisão cabe a Fachin.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/2/gonet-e-favoravel-a-extensao-do-inquerito-sobre-campanha-de-vorcaro-contra-bacen",
+     "outlet": "O Tempo",
+     "date": "2026-12-02",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_46",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "A Folha informa que a crise no STF atrasou por mais de dois meses a prisão de Augusto Lima (pedida pela PF em 16 de setembro, decidida por Fachin em 24 de novembro) e ainda trava outras fases da Compliance Zero. O STF afirma que as decisões respeitam o devido processo legal.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/crise-no-stf-travou-prisao-de-ex-socio-do-master-por-dois-meses-e-ainda-emperra-novas-fases-da-operacao.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-02",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_47",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-09-30",
+    "text": "Em depoimento à PF de 30 de setembro, cuja gravação o SBT News obteve e divulgou em 2 de dezembro, Daniel Vorcaro negou que pretendesse fugir do país e disse que a viagem aos Emirados Árabes era para fechar a venda do Master. É a versão do investigado.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-carla/vorcaro-nega-fuga-a-pf-e-chama-suspeita-de-fantasia",
+     "outlet": "SBT News",
+     "date": "2026-12-02",
+     "kind": "declaration"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_48",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "Em depoimento à PF divulgado pelo Metrópoles e noticiado pelo Poder360 em 2 de dezembro (data da divulgação, não do depoimento), Daniel Vorcaro afirmou que a expressão «dar um sacode», em mensagens sobre dois ex-funcionários de uma embarcação, tinha sentido figurado e negou ter ordenado violência. É a versão do investigado.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.poder360.com.br/poder-justica/vorcaro-diz-a-pf-que-ordem-para-dar-um-sacode-nao-era-literal/",
+     "outlet": "Poder360",
+     "date": "2026-12-02",
+     "kind": "declaration"
     }
    ]
   },
