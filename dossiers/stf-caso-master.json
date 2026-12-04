@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -542,11 +542,11 @@
    "id": "status_pgr",
    "kind": "current_status",
    "payload": {
-    "title": "PGR pede complementação dos 4 relatórios da PF",
+    "title": "Fachin dá 10 dias à PF para complementar 4 relatórios",
     "received_on": "2026-11-23",
-    "deadline_days": 15,
-    "deadline_estimate": "2026-12-08",
-    "deadline_note": "Segundo o g1, a PGR pediu a Fachin a complementação dos relatórios, o que não equivale a pedir abertura de inquérito. Não há nova data confirmada para uma manifestação de mérito. A Itatiaia informa que o prazo original de 15 dias é impróprio: o descumprimento não gera sanção automática. A data de 8 de dezembro é uma estimativa do Politeia em dias corridos para o prazo original. Segundo o JusConsulta, como o ano judiciário do STF termina em 18 de dezembro e o recesso vai até 6 de fevereiro de 2027, a complementação dificilmente chega antes do recesso; é uma avaliação do veículo.",
+    "deadline_days": 10,
+    "deadline_estimate": "2026-12-13",
+    "deadline_note": "O prazo é para a equipe técnica da PF na Operação Compliance Zero, não para a PGR. A data de 13 de dezembro é uma estimativa do Politeia em dias corridos a partir da decisão de 3 de dezembro. Não há data confirmada para manifestação de mérito da PGR; a decisão não abre inquérito contra os ministros.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -597,6 +597,18 @@
     {
      "url": "https://www.jusconsulta.com.br/noticias/pgr-pede-a-pf-relatorios-mais-completos-sobre-ministros-do-stf",
      "outlet": "JusConsulta",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/caso-master-fachin-manda-pf-complementar-relatorios-sobre-ministros-do-stf-e-reforca-dever-de-comunicar-indicios-de-crimes.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master",
+     "outlet": "Agência Brasil",
      "date": "2026-12-03",
      "kind": "press_report"
     }
@@ -1535,6 +1547,84 @@
      "outlet": "Poder360",
      "date": "2026-12-02",
      "kind": "declaration"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_49",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-03",
+    "text": "A pedido da PGR, apresentado por Paulo Gonet em 1º de dezembro, Edson Fachin determinou que a equipe técnica da PF na Operação Compliance Zero complemente em 10 dias os relatórios que mencionam Alexandre de Moraes, Dias Toffoli, André Mendonça e Kassio Nunes Marques. Fachin reiterou o dever legal da PF de comunicar indícios de crime; a menção nos relatórios não comprova ilícito.",
+    "status": "official_reported",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/caso-master-fachin-manda-pf-complementar-relatorios-sobre-ministros-do-stf-e-reforca-dever-de-comunicar-indicios-de-crimes.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_50",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-03",
+    "text": "A pedido da PGR, Edson Fachin prorrogou por 60 dias a investigação sobre o ex-governador Cláudio Castro e os investimentos de R$ 3,7 bilhões do Rioprevidência em ativos do Banco Master.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.r7.com/brasilia/fachin-prorroga-por-60-dias-investigacao-contra-claudio-castro-no-caso-master-04122026/",
+     "outlet": "R7 / Estadão Conteúdo",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_51",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-03",
+    "text": "A pedido da PF, com parecer favorável da PGR, Edson Fachin prorrogou por 60 dias o inquérito sobre a suposta contratação de influenciadores para atacar o Banco Central e defender o Banco Master.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://valor.globo.com/financas/noticia/2026/12/03/fachin-prorroga-investigacao-sobre-influenciadores-contratados-para-atacar-bc-e-defender-master.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-03",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_52",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-02",
+    "text": "Segundo a Lupa Política, Augusto Lima foi transferido na noite de 2 de dezembro para a Papudinha, no 19º Batalhão da Polícia Militar do Distrito Federal, por determinação do STF.",
+    "status": "fact_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://lupapolitica.com.br/2026/12/03/caso-master-augusto-lima-e-transferido-para-presidio-onde-estao-vorcaro-e-ex-presidente-do-brb/",
+     "outlet": "Lupa Política",
+     "date": "2026-12-03",
+     "kind": "press_report"
     }
    ]
   },
