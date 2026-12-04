@@ -13,6 +13,11 @@ from connectors.news.politics import POLITICS_TOPIC, is_political_news, topics_f
 
 EXCERPT_CHARS = 320
 TAG_RE = re.compile(r"<[^>]+>")
+CDATA = r"<!\[CDATA\[(?:(?!\]\]>).)*\]\]>"
+CDATA_RE = re.compile(rf"({CDATA})", re.DOTALL)
+DESCRIPTION_RE = re.compile(rf"{CDATA}|(<description>)((?:{CDATA}|(?!<!\[CDATA\[|</description>).)*)(</description>)",
+                            re.DOTALL)
+UNESCAPED_XML_RE = re.compile(r"[<>]|&(?!amp;|lt;|gt;|apos;|quot;|#[0-9]+;|#x[0-9a-fA-F]+;)")
 
 
 def _text(el, tag: str) -> str | None:
@@ -24,11 +29,33 @@ def _categories(item) -> tuple[str, ...]:
     return tuple(c.text for c in item.findall("category") if c.text)
 
 
+def _escape_description(match: re.Match[str]) -> str:
+    start, body, end = match.groups()
+    if start is None:
+        return match[0]
+    parts = CDATA_RE.split(body)
+    return start + "".join(
+        part if i % 2 else UNESCAPED_XML_RE.sub(lambda m: html.escape(m[0], quote=False), part)
+        for i, part in enumerate(parts)
+    ) + end
+
+
+def _parse_rss(payload: str | bytes):
+    try:
+        return ElementTree.fromstring(payload)
+    except ElementTree.ParseError:
+        if isinstance(payload, bytes):
+            repaired = DESCRIPTION_RE.sub(_escape_description, payload.decode("latin-1")).encode("latin-1")
+        else:
+            repaired = DESCRIPTION_RE.sub(_escape_description, payload)
+        return ElementTree.fromstring(repaired)
+
+
 def rss_categories(payload: str | None) -> dict[str, tuple[str, ...]]:
     if not payload:
         return {}
     try:
-        root = ElementTree.fromstring(payload)
+        root = _parse_rss(payload)
     except (DefusedXmlException, ElementTree.ParseError, ValueError):
         return {}
     return {link: _categories(item) for item in root.iter("item") if (link := _text(item, "link"))}
@@ -66,7 +93,7 @@ class NewsConnector(Connector):
         for idx, raw in enumerate(batch.raw):
             feed = feeds.get(raw.source_record_key or "", {"id": raw.source_record_key, "outlet": "?"})
             try:
-                root = ElementTree.fromstring(raw.response.content)
+                root = _parse_rss(raw.response.content)
             except ElementTree.ParseError as exc:
                 batch.issues.append(Issue("warning", "malformed_feed", str(exc), {"feed": feed["id"]}, raw=idx))
                 continue
