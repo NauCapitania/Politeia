@@ -212,3 +212,12 @@ def test_dossier_without_sources_is_rejected(tmp_path):
         {"id": "a", "kind": "k", "payload": {}, "sources": []}]}))
     with pytest.raises(DossierError):
         read_dossiers(tmp_path)
+
+
+def test_news_rss_repair_is_linear_on_unclosed_description_with_cdata():
+    payload = "<rss><channel><item><title>A</title><description>" + '<![CDATA[x]]> <p">' * 2000
+    feed = {"id": "agencia_senado", "url": "https://feed.example/rss", "outlet": "Agência Senado"}
+    with make_client(lambda _: httpx.Response(200, text=payload), hosts=("feed.example",)) as client:
+        batch = NewsConnector({"feeds": [feed]}, client).run("news")
+
+    assert [issue.code for issue in batch.issues] == ["malformed_feed", "no_items"]

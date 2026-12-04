@@ -13,8 +13,9 @@ from connectors.news.politics import POLITICS_TOPIC, is_political_news, topics_f
 
 EXCERPT_CHARS = 320
 TAG_RE = re.compile(r"<[^>]+>")
-CDATA_RE = re.compile(r"(<!\[CDATA\[.*?\]\]>)", re.DOTALL)
-DESCRIPTION_RE = re.compile(r"<!\[CDATA\[.*?\]\]>|(<description>)((?:<!\[CDATA\[.*?\]\]>|.)*?)(</description>)",
+CDATA = r"<!\[CDATA\[(?:(?!\]\]>).)*\]\]>"
+CDATA_RE = re.compile(rf"({CDATA})", re.DOTALL)
+DESCRIPTION_RE = re.compile(rf"{CDATA}|(<description>)((?:{CDATA}|(?!<!\[CDATA\[|</description>).)*)(</description>)",
                             re.DOTALL)
 UNESCAPED_XML_RE = re.compile(r"[<>]|&(?!amp;|lt;|gt;|apos;|quot;|#[0-9]+;|#x[0-9a-fA-F]+;)")
 
