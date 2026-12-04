@@ -13,7 +13,8 @@ from connectors.news.politics import POLITICS_TOPIC, is_political_news, topics_f
 
 EXCERPT_CHARS = 320
 TAG_RE = re.compile(r"<[^>]+>")
-DESCRIPTION_RE = re.compile(r"<!\[CDATA\[.*?\]\]>|(<description>)(\s*<!\[CDATA\[.*?\]\]>\s*|.*?)(</description>)",
+CDATA_RE = re.compile(r"(<!\[CDATA\[.*?\]\]>)", re.DOTALL)
+DESCRIPTION_RE = re.compile(r"<!\[CDATA\[.*?\]\]>|(<description>)((?:<!\[CDATA\[.*?\]\]>|.)*?)(</description>)",
                             re.DOTALL)
 UNESCAPED_XML_RE = re.compile(r"[<>]|&(?!amp;|lt;|gt;|apos;|quot;|#[0-9]+;|#x[0-9a-fA-F]+;)")
 
@@ -29,9 +30,13 @@ def _categories(item) -> tuple[str, ...]:
 
 def _escape_description(match: re.Match[str]) -> str:
     start, body, end = match.groups()
-    if start is None or body.lstrip().startswith("<![CDATA["):
+    if start is None:
         return match[0]
-    return start + UNESCAPED_XML_RE.sub(lambda m: html.escape(m[0], quote=False), body) + end
+    parts = CDATA_RE.split(body)
+    return start + "".join(
+        part if i % 2 else UNESCAPED_XML_RE.sub(lambda m: html.escape(m[0], quote=False), part)
+        for i, part in enumerate(parts)
+    ) + end
 
 
 def _parse_rss(payload: str | bytes):

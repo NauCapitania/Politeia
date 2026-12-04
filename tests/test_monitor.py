@@ -84,6 +84,10 @@ def test_agencia_senado_rss_recovers_broken_html_in_descriptions():
 <description><![CDATA[<p>Texto da comissão.</p></description>]]></description></item>
 <item><title>Votação no Senado</title><link>https://ex.com/votacao</link>
 <description>&lt;p&gt;Votação encerrada.&lt;/p&gt;</description></item>
+<item><title>Sessão mista</title><link>https://ex.com/mista</link>
+<description><![CDATA[<b>Abertura</b>]]> <p">Debate & votação</description></item>
+<item><title>Sessão inversa</title><link>https://ex.com/inversa</link>
+<description><p">Antes <![CDATA[<b>depois</b>]]></description></item>
 <item><title>Agenda do Senado</title><link>https://ex.com/agenda</link><description></description></item>
 </channel></rss>"""
     feed = {"id": "agencia_senado", "url": "https://feed.example/rss", "outlet": "Agência Senado"}
@@ -93,7 +97,8 @@ def test_agencia_senado_rss_recovers_broken_html_in_descriptions():
 
     assert not batch.issues
     assert [n.excerpt for n in batch.news] == [
-        "O Senado realizou sessão & debateu o orçamento.", "Texto da comissão.", "Votação encerrada.", None,
+        "O Senado realizou sessão & debateu o orçamento.", "Texto da comissão.", "Votação encerrada.",
+        "Abertura Debate & votação", "Antes depois", None,
     ]
     assert batch.news[0].published_at.date() == date(2026, 12, 3)
     assert rss_categories(payload)["https://ex.com/sessao"] == ("Política",)
