@@ -156,6 +156,10 @@ def test_api_exposes_the_map(api):
     master = next(p for p in d["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     assert master["deadlines"][0]["due_on"] == "2026-12-13" and master["news"][0]["url"].endswith("pgr-relatorios")
     assert all(st["sources"] for st in master["steps"] if st["status"] == "done")
+    assert "CBN projeta para 2027" in master["deadlines"][0]["note"]
+    assert any(s["outlet"] == "CBN" and s["kind"] == "analysis" for s in master["sources"])
+    assert not any(s["outlet"] == "CBN" and s["kind"] == "analysis"
+                   for st in master["steps"] if st["status"] == "done" for s in st["sources"])
     race = next(a for a in d["analyses"] if a["id"] == "ana_presidencia_2027")
     assert all(e["sources"] for e in race["estimates"])
     links = api.get("/v1/ontologia/ligacoes/ins_br_senado").json()
