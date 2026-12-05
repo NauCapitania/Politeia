@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1625,6 +1625,48 @@
      "outlet": "Lupa Política",
      "date": "2026-12-03",
      "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_53",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-04",
+    "text": "Segundo a piauí e o Estadão, o conselho de administração do FGC determinou investigação interna sob supervisão externa independente após a piauí revelar mensagens trocadas entre Daniel Lima e Daniel Vorcaro de 2023 a novembro de 2025. Lima aceitou a recomendação de afastamento preventivo da diretoria-presidência, e o conselheiro Genaro Dueire Lins assume interinamente.",
+    "status": "fact_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://piaui.uol.com.br/web/daniel-lima-afastado-fgc/",
+     "outlet": "piauí",
+     "date": "2026-12-04",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.estadao.com.br/economia/presidente-fgc-afastamento-vorcaro-master/",
+     "outlet": "Estadão",
+     "date": "2026-12-04",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_54",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-04",
+    "text": "Segundo a análise da CBN, a PF deve entregar a complementação dos relatórios por volta de 14 de dezembro, salvo prorrogação, e a PGR terá até 15 dias após a entrega para emitir novo parecer. Com o recesso do STF, a análise sobre a abertura de inquéritos contra Alexandre de Moraes, Dias Toffoli, André Mendonça e Nunes Marques e a definição do relator devem ficar para 2027.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://cbn.globo.com/politica/noticia/2026/12/04/stf-deixa-para-2027-decisao-sobre-investigacao-de-ministros-citados-no-caso-master.ghtml",
+     "outlet": "CBN",
+     "date": "2026-12-04",
+     "kind": "analysis"
     }
    ]
   },
