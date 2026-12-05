@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -546,7 +546,7 @@
     "received_on": "2026-11-23",
     "deadline_days": 10,
     "deadline_estimate": "2026-12-13",
-    "deadline_note": "O prazo é para a equipe técnica da PF na Operação Compliance Zero, não para a PGR. A data de 13 de dezembro é uma estimativa do Politeia em dias corridos a partir da decisão de 3 de dezembro. Não há data confirmada para manifestação de mérito da PGR; a decisão não abre inquérito contra os ministros.",
+    "deadline_note": "O prazo de dez dias é para a equipe técnica da PF na Operação Compliance Zero, não para a PGR. A data de 13 de dezembro é uma estimativa do Politeia em dias corridos a partir da decisão de 3 de dezembro. A CBN estima a entrega por volta de 14 de dezembro, salvo prorrogação, e informa que a PGR terá até 15 dias após a entrega para emitir novo parecer. Com o recesso do STF, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos contra Alexandre de Moraes, Dias Toffoli, André Mendonça e Nunes Marques e a definição do relator. Não há data confirmada para a manifestação de mérito da PGR, nem decisão de abrir inquérito contra os ministros.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -611,6 +611,12 @@
      "outlet": "Agência Brasil",
      "date": "2026-12-03",
      "kind": "press_report"
+    },
+    {
+     "url": "https://cbn.globo.com/politica/noticia/2026/12/04/stf-deixa-para-2027-decisao-sobre-investigacao-de-ministros-citados-no-caso-master.ghtml",
+     "outlet": "CBN",
+     "date": "2026-12-04",
+     "kind": "analysis"
     }
    ]
   },
@@ -1624,6 +1630,30 @@
      "url": "https://lupapolitica.com.br/2026/12/03/caso-master-augusto-lima-e-transferido-para-presidio-onde-estao-vorcaro-e-ex-presidente-do-brb/",
      "outlet": "Lupa Política",
      "date": "2026-12-03",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_53",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-04",
+    "text": "Segundo a piauí e o Estadão, o conselho de administração do FGC determinou investigação interna sob supervisão externa independente após a piauí revelar mensagens trocadas entre Daniel Lima e Daniel Vorcaro de 2023 a novembro de 2025. Lima aceitou a recomendação de afastamento preventivo da diretoria-presidência, e o conselheiro Genaro Dueire Lins assume interinamente.",
+    "status": "fact_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://piaui.uol.com.br/web/daniel-lima-afastado-fgc/",
+     "outlet": "piauí",
+     "date": "2026-12-04",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.estadao.com.br/economia/presidente-fgc-afastamento-vorcaro-master/",
+     "outlet": "Estadão",
+     "date": "2026-12-04",
      "kind": "press_report"
     }
    ]
