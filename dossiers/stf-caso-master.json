@@ -1700,7 +1700,7 @@
    "payload": {
     "date": "2026-12-05",
     "text": "Em editorial, a Folha de S.Paulo afirmou que o BRB ainda não havia divulgado as demonstrações financeiras de 2025, citou provisões estimadas entre R$ 6,6 bilhões e R$ 8,8 bilhões e informou que o banco aprovou um aumento de capital de até R$ 8,8 bilhões.",
-    "status": "Opinião",
+    "status": "analysis",
     "track": "caso"
    },
    "sources": [
