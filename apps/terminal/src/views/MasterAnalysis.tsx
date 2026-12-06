@@ -10,7 +10,7 @@ const REPORT: Record<string, { label: string; color: string }> = {
   not_reported: { label: 'Sem relatório citado', color: '#3a4552' },
 }
 const TRACK: Record<string, string> = { caso: 'Caso Master', stf: 'STF', senado: 'Senado' }
-const STATUS: Record<string, string> = { official_reported: 'Ato oficial (reportado)', fact_reported: 'Fato reportado', press_report: 'Reportagem' }
+const STATUS: Record<string, string> = { official_reported: 'Ato oficial (reportado)', fact_reported: 'Fato reportado', press_report: 'Reportagem', analysis: 'Opinião' }
 
 export function MasterAnalysis() {
   const q = useDossier('stf-caso-master')

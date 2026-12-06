@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1655,6 +1655,60 @@
      "outlet": "Estadão",
      "date": "2026-12-04",
      "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_54",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-05",
+    "text": "Segundo o blog de Luísa Martins, da CNN Brasil, Gilmar Mendes formalizou a Edson Fachin uma proposta de emenda ao regimento do STF para levar inquéritos e ações penais ao plenário quando dois ministros da Turma estiverem impedidos. É a situação de Dias Toffoli e Kassio Nunes Marques na Segunda Turma no caso Master. A proposta ainda não foi votada.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/gilmar-propoe-a-fachin-regra-que-pode-tirar-caso-master-da-segunda-turma/",
+     "outlet": "CNN Brasil — blog de Luísa Martins",
+     "date": "2026-12-05",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_55",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-06",
+    "text": "O R7 reportou que, na investigação sobre o grupo conhecido como «A Turma», a PF descreve uma suposta estrutura de segurança armada, com contratação de um atirador de precisão, e uma rede que incluiria policiais federais e integrantes da Interpol. A defesa de Daniel Vorcaro classificou como fictícia a acusação de que ele liderava uma organização criminosa violenta.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.r7.com/brasilia/cachorro-perdido-mounjaro-e-sniper-os-bastidores-das-investigacoes-sobre-vorcaro-06122026/",
+     "outlet": "R7",
+     "date": "2026-12-06",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_56",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-05",
+    "text": "Em editorial, a Folha de S.Paulo afirmou que o BRB ainda não havia divulgado as demonstrações financeiras de 2025, citou provisões estimadas entre R$ 6,6 bilhões e R$ 8,8 bilhões e informou que o banco aprovou um aumento de capital de até R$ 8,8 bilhões.",
+    "status": "analysis",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/complacencia-com-o-brb-ja-passa-dos-limites.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-05",
+     "kind": "analysis"
     }
    ]
   },

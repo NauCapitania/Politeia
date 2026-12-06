@@ -391,7 +391,8 @@ class _Loader:
                          organization_id=None, label=a["actor"], role="ator_processual", detail=a.get("powers"),
                          epistemic_status="official" if official else "press_report")
                 self.cite("process.participants", f"par_{pid}_{item.id}", item.sources)
-            events = sorted(master["timeline_event"], key=lambda i: (i.payload.get("date") or "", i.id))
+            events = sorted((i for i in master["timeline_event"] if i.payload.get("status") != "analysis"),
+                            key=lambda i: (i.payload.get("date") or "", i.id))
             for n, item in enumerate(events):
                 self.add(M.Step, id=f"stp_{item.id}", proceeding_id=pid, ordinal=n, title=item.payload.get("track"),
                          text=item.payload["text"], happened_on=parse_date(item.payload.get("date")),

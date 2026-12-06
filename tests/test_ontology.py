@@ -167,6 +167,18 @@ def test_api_exposes_the_map(api):
     assert api.get("/v1/ontologia/ligacoes/ins_nao_existe").status_code == 404
 
 
+def test_master_editorial_stays_in_dossier_without_becoming_a_proceeding_step(api):
+    dossier = api.get("/v1/dossies/stf-caso-master").json()
+    editorial = next(item for item in dossier["items"]["timeline_event"] if item["id"] == "tl_master_56")
+    assert editorial["status"] == "analysis" and editorial["sources"]
+
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"]: step for step in proceeding["steps"]}
+    assert "stp_tl_master_56" not in steps
+    assert steps["stp_tl_master_49"]["status"] == "done"
+
+
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     doc = json.loads(ONTOLOGY_FILE.read_text(encoding="utf-8"))
     doc["competences"][0]["legal_basis"] = "lei_inexistente"

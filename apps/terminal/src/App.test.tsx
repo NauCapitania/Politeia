@@ -177,6 +177,16 @@ describe('Plataforma modular', () => {
     expect(await screen.findByRole('heading', { name: 'Análises' })).toBeInTheDocument()
   })
 
+  it('identifica um editorial na linha do tempo do caso Master como opinião', async () => {
+    mockFetch({ '/v1/dossies/stf-caso-master': { items: {
+      minister: [], procedure_actor: [], impeachment_step: [],
+      timeline_event: [{ id: 'ev-editorial', date: '2026-12-05', track: 'caso', text: 'Editorial de teste', status: 'analysis', sources: [] }],
+    } } })
+    useStore.setState({ view: 'analises', analysisId: 'caso-master' })
+    renderApp()
+    expect(await screen.findByText('· Opinião')).toBeInTheDocument()
+  })
+
   it('cria outra análise, conserva suas notas e prepara uma pergunta sem enviar automaticamente', async () => {
     useStore.setState({ view: 'analises' })
     const app = renderApp()
