@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1709,6 +1709,24 @@
      "outlet": "Folha de S.Paulo",
      "date": "2026-12-05",
      "kind": "analysis"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_57",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-06",
+    "text": "Segundo a Folha de S.Paulo, o relatório da PF sobre Alexandre de Moraes devolvido pela PGR para complementação omitiu que o ministro votou a favor dos interesses de Daniel Vorcaro no julgamento sobre novos cursos de medicina, além das 47 mensagens apagadas de Vorcaro a Moraes e do contrato de R$ 131 milhões do escritório de Viviane Barci de Moraes com o Master. A PF nega omissões e diz que cruzar dados extrapolaria a ordem do STF; Moraes não se manifestou.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/relatorio-da-pf-omitiu-atuacao-de-moraes-a-favor-de-vorcaro-em-julgamento-sobre-cursos-de-medicina.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-06",
+     "kind": "press_report"
     }
    ]
   },
