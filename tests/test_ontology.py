@@ -179,6 +179,33 @@ def test_master_editorial_stays_in_dossier_without_becoming_a_proceeding_step(ap
     assert steps["stp_tl_master_49"]["status"] == "done"
 
 
+def test_december_8_dossier_updates_keep_source_attribution(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-08"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_58": ("2026-12-07", "C-Level Folha", "press_report"),
+        "tl_master_59": ("2026-12-07", "Agência Câmara de Notícias", "official"),
+        "tl_master_60": ("2026-12-08", "UOL (Daniela Lima)", "press_report"),
+        "tl_master_61": ("2026-12-08", "Folha de S.Paulo (Painel)", "press_report"),
+    }
+    for item_id, (date, outlet, kind) in expected.items():
+        assert any(source["url"].startswith("https://") and
+                   (source["date"], source["outlet"], source["kind"]) == (date, outlet, kind)
+                   for source in timeline[item_id]["sources"])
+    assert timeline["tl_master_60"]["status"] == "press_report"
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert not any(step["id"] == "stp_tl_master_60" for step in proceeding["steps"])
+
+    senate = api.get("/v1/dossies/presidencia-2027").json()
+    assert senate["as_of"] >= "2026-12-08"
+    sources = senate["items"]["contest"][0]["sources"]
+    dated = {(source["outlet"], source["kind"]) for source in sources
+             if source["date"] == "2026-12-07" and source["url"].startswith("https://")}
+    assert {("Metrópoles (Gustavo Zucchi)", "press_report"), ("Estadão (Eliane Cantanhêde)", "analysis")} <= dated
+
+
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     doc = json.loads(ONTOLOGY_FILE.read_text(encoding="utf-8"))
     doc["competences"][0]["legal_basis"] = "lei_inexistente"
