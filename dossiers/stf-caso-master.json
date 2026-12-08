@@ -1773,6 +1773,7 @@
     "date": "2026-12-08",
     "text": "Segundo reportagem de Daniela Lima no UOL, uma ala do STF defende levar o caso Master da Segunda Turma ao plenário e sortear um novo relator entre ministros que não estão sob escrutínio da PF e da PGR, em vez de devolver a relatoria a André Mendonça. A reportagem descreve uma articulação interna, não uma decisão do STF.",
     "status": "press_report",
+    "project_as_step": false,
     "track": "stf"
    },
    "sources": [

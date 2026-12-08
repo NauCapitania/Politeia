@@ -193,6 +193,10 @@ def test_december_8_dossier_updates_keep_source_attribution(api):
         assert any(source["url"].startswith("https://") and
                    (source["date"], source["outlet"], source["kind"]) == (date, outlet, kind)
                    for source in timeline[item_id]["sources"])
+    assert timeline["tl_master_60"]["status"] == "press_report"
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert not any(step["id"] == "stp_tl_master_60" for step in proceeding["steps"])
 
     senate = api.get("/v1/dossies/presidencia-2027").json()
     assert senate["as_of"] >= "2026-12-08"
