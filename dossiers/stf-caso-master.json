@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1726,6 +1726,78 @@
      "url": "https://www1.folha.uol.com.br/poder/2026/12/relatorio-da-pf-omitiu-atuacao-de-moraes-a-favor-de-vorcaro-em-julgamento-sobre-cursos-de-medicina.shtml",
      "outlet": "Folha de S.Paulo",
      "date": "2026-12-06",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_58",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-07",
+    "text": "A C-Level Folha revelou que Ricardo Siqueira Rodrigues, conhecido como Ricardo Gordo, citou Daniel e Henrique Vorcaro em delação de 2018 sobre supostos desvios e propinas no financiamento de um hotel em Belo Horizonte. O relato não gerou denúncia criminal sobre o episódio. A defesa de Henrique disse desconhecer a delação e negou as alegações. Anos depois, a PF apontou Rodrigues como responsável por viabilizar aplicações do Rioprevidência no Master; ele foi alvo da 8ª fase da Compliance Zero.",
+    "status": "press_report",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/vorcaro-foi-citado-por-delator-da-lava-jato-em-2018-por-desvios-e-propina-em-financiamento-de-hotel.shtml",
+     "outlet": "C-Level Folha",
+     "date": "2026-12-07",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_59",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-07",
+    "text": "A Agência Câmara anunciou que a Comissão de Segurança Pública convocou o ministro da Justiça e Segurança Pública, Wellington César Lima e Silva, para 08/12 às 14h. A comissão quer esclarecer a reestruturação da Polícia Federal, as mudanças nos cargos ocupados por Daniel Cola e Wedson Cajé e as medidas para garantir a continuidade da investigação do Banco Master.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+     "outlet": "Agência Câmara de Notícias",
+     "date": "2026-12-07",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_60",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "Segundo reportagem de Daniela Lima no UOL, uma ala do STF defende levar o caso Master da Segunda Turma ao plenário e sortear um novo relator entre ministros que não estão sob escrutínio da PF e da PGR, em vez de devolver a relatoria a André Mendonça. A reportagem descreve uma articulação interna, não uma decisão do STF.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.uol.com.br/colunas/daniela-lima/2026/12/08/ala-do-stf-defende-caso-master-no-plenario-e-com-novo-relator.htm",
+     "outlet": "UOL (Daniela Lima)",
+     "date": "2026-12-08",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_61",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "Segundo o Painel da Folha, a 5ª Turma Cível do TJDFT deu 15 dias ao BRB para entregar a Fábio Félix as informações e os documentos não sigilosos sobre as tratativas para comprar o Banco Master. O banco pode resguardar dados protegidos por sigilo bancário ou empresarial, desde que motive cada restrição. A multa por descumprimento pode chegar a R$ 30 mil por dia.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-determina-que-brb-forneca-dados-de-tratativas-da-compra-do-master.shtml",
+     "outlet": "Folha de S.Paulo (Painel)",
+     "date": "2026-12-08",
      "kind": "press_report"
     }
    ]
