@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -1663,7 +1663,7 @@
    "kind": "timeline_event",
    "payload": {
     "date": "2026-12-05",
-    "text": "Segundo o blog de Luísa Martins, da CNN Brasil, Gilmar Mendes formalizou a Edson Fachin uma proposta de emenda ao regimento do STF para levar inquéritos e ações penais ao plenário quando dois ministros da Turma estiverem impedidos. É a situação de Dias Toffoli e Kassio Nunes Marques na Segunda Turma no caso Master. A proposta ainda não foi votada.",
+    "text": "Segundo o blog de Luísa Martins, da CNN Brasil, Gilmar Mendes formalizou a Edson Fachin uma proposta de emenda ao regimento do STF para levar inquéritos e ações penais ao plenário quando dois ministros da Turma estiverem impedidos. A proposta ainda não foi votada.",
     "status": "press_report",
     "track": "stf"
    },
@@ -1790,7 +1790,7 @@
    "kind": "timeline_event",
    "payload": {
     "date": "2026-12-08",
-    "text": "Segundo o Painel da Folha, a 5ª Turma Cível do TJDFT deu 15 dias ao BRB para entregar a Fábio Félix as informações e os documentos não sigilosos sobre as tratativas para comprar o Banco Master. O banco pode resguardar dados protegidos por sigilo bancário ou empresarial, desde que motive cada restrição. A multa por descumprimento pode chegar a R$ 30 mil por dia.",
+    "text": "A 5ª Turma Cível do TJDFT deu 15 dias ao BRB para entregar a Fábio Félix as informações e os documentos não sigilosos sobre as tratativas para comprar o Banco Master. O banco deve justificar individualmente eventuais restrições e pode ocultar os trechos protegidos por lei. A multa por descumprimento é de R$ 2 mil por dia, limitada a R$ 30 mil no total.",
     "status": "official_reported",
     "track": "caso"
    },
@@ -1799,6 +1799,112 @@
      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-determina-que-brb-forneca-dados-de-tratativas-da-compra-do-master.shtml",
      "outlet": "Folha de S.Paulo (Painel)",
      "date": "2026-12-08",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/justica-do-df-da-15-dias-para-brb-detalhar-negociacao-frustrada-com-banco-master.ghtml",
+     "outlet": "G1",
+     "date": "2026-12-08",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_62",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "O Bastidor noticiou que, em ação de ressarcimento movida pelo BRB, o TJDFT ampliou as restrições patrimoniais para sete ex-dirigentes e afastou o teto de R$ 1 milhão fixado em primeira instância. O desembargador Angelo Passareli também determinou o bloqueio de ativos financeiros do ex-presidente Paulo Henrique Costa e a indisponibilidade de seis imóveis que a PF atribui a ele. A decisão é monocrática e cabe recurso.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://obastidor.com.br/justica/bloqueio-alem-de-1-milhao/",
+     "outlet": "O Bastidor",
+     "date": "2026-12-08",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_63",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "A C-Level Folha revelou que, em petição de 1º de dezembro, a defesa de Vladimir Timerman, da Esh Capital, pediu o cruzamento de dados dos celulares de Nelson Tanure e Daniel Vorcaro na Operação Compliance Zero. A PGR havia se manifestado contra o pedido anterior de transferir três procedimentos ao STF, por entender que, a princípio, os fatos não guardavam estrita correlação com a operação. A defesa de Tanure disse que ele não pode comentar conversas das quais não participou.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/gestor-de-fundo-tenta-ampliar-investigacao-sobre-relacoes-entre-tanure-e-vorcaro-no-caso-master.shtml",
+     "outlet": "C-Level Folha",
+     "date": "2026-12-08",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_64",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "A governadora Celina Leão encaminhou à CLDF um projeto de lei para autorizar a transferência do controle acionário do BRB e uma proposta de emenda à Lei Orgânica do DF. A federalização é a opção preferencial, mas o projeto admite a transferência para a iniciativa privada. O envio dos projetos não altera por si só o controle acionário do banco.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://agenciabrasilia.df.gov.br/w/celina-leao-assina-projetos-que-autorizam-transferencia-do-controle-acionario-do-brb",
+     "outlet": "Agência Brasília",
+     "date": "2026-12-08",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_65",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-08",
+    "text": "Em audiência na Comissão de Segurança Pública da Câmara, o ministro Wellington César Lima e Silva afirmou que os delegados responsáveis enviarão diretamente ao STF os relatórios complementares sobre menções a ministros, sem passar pela direção-geral da PF. Segundo ele, o Ministério da Justiça não participa da complementação nem receberá o conteúdo.",
+    "status": "official_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.camara.leg.br/noticias/1327314-ministro-da-justica-diz-na-camara-que-sua-pasta-supervisiona-a-policia-federal-mas-nao-dirige-as-investigacoes",
+     "outlet": "Agência Câmara de Notícias",
+     "date": "2026-12-08",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.poder360.com.br/poder-justica/pf-enviara-relatorios-do-master-direto-ao-stf-diz-ministro-da-justica/",
+     "outlet": "Poder360",
+     "date": "2026-12-08",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_66",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-09",
+    "text": "Segundo O Globo, a proposta de Gilmar Mendes deve passar primeiro pela Comissão de Regimento do STF, formada por Alexandre de Moraes, Luiz Fux e Kassio Nunes Marques. A aprovação exige seis votos e não levaria automaticamente o caso Master ao plenário: Dias Toffoli se declarou impedido no caso, enquanto o impedimento de Nunes Marques mencionado na reportagem se refere ao julgamento sobre as menções a Moraes no celular de Vorcaro.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/moraes-fux-e-nunes-marques-vao-fazer-primeira-analise-da-proposta-de-gilmar-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-09",
      "kind": "press_report"
     }
    ]
