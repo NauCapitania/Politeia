@@ -206,6 +206,31 @@ def test_december_8_dossier_updates_keep_source_attribution(api):
     assert {("Metrópoles (Gustavo Zucchi)", "press_report"), ("Estadão (Eliane Cantanhêde)", "analysis")} <= dated
 
 
+def test_december_9_master_dossier_updates_and_fine_correction(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-09"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    fine = timeline["tl_master_61"]
+    assert "R$ 2 mil por dia, limitada a R$ 30 mil no total" in fine["text"]
+    expected = {
+        "tl_master_61": ("2026-12-08", "G1", "press_report"),
+        "tl_master_62": ("2026-12-08", "O Bastidor", "press_report"),
+        "tl_master_63": ("2026-12-08", "C-Level Folha", "press_report"),
+        "tl_master_64": ("2026-12-08", "Agência Brasília", "official"),
+        "tl_master_65": ("2026-12-08", "Poder360", "press_report"),
+        "tl_master_66": ("2026-12-09", "O Globo", "press_report"),
+    }
+    for item_id, (date, outlet, kind) in expected.items():
+        assert any(source["url"].startswith("https://") and
+                   (source["date"], source["outlet"], source["kind"]) == (date, outlet, kind)
+                   for source in timeline[item_id]["sources"])
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert "stp_tl_master_65" in steps
+    assert {"stp_tl_master_63", "stp_tl_master_66"}.isdisjoint(steps)
+
+
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     doc = json.loads(ONTOLOGY_FILE.read_text(encoding="utf-8"))
     doc["competences"][0]["legal_basis"] = "lei_inexistente"
