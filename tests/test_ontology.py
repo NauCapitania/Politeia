@@ -228,7 +228,7 @@ def test_december_9_master_dossier_updates_and_fine_correction(api):
     proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     steps = {step["id"] for step in proceeding["steps"]}
     assert "stp_tl_master_65" in steps
-    assert {"stp_tl_master_63", "stp_tl_master_66"}.isdisjoint(steps)
+    assert {"stp_tl_master_62", "stp_tl_master_63", "stp_tl_master_64", "stp_tl_master_66"}.isdisjoint(steps)
 
 
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):

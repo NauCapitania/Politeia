@@ -1816,6 +1816,7 @@
     "date": "2026-12-08",
     "text": "O Bastidor noticiou que, em ação de ressarcimento movida pelo BRB, o TJDFT ampliou as restrições patrimoniais para sete ex-dirigentes e afastou o teto de R$ 1 milhão fixado em primeira instância. O desembargador Angelo Passareli também determinou o bloqueio de ativos financeiros do ex-presidente Paulo Henrique Costa e a indisponibilidade de seis imóveis que a PF atribui a ele. A decisão é monocrática e cabe recurso.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "caso"
    },
    "sources": [
@@ -1853,6 +1854,7 @@
     "date": "2026-12-08",
     "text": "A governadora Celina Leão encaminhou à CLDF um projeto de lei para autorizar a transferência do controle acionário do BRB e uma proposta de emenda à Lei Orgânica do DF. A federalização é a opção preferencial, mas o projeto admite a transferência para a iniciativa privada. O envio dos projetos não altera por si só o controle acionário do banco.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "caso"
    },
    "sources": [
