@@ -34,7 +34,8 @@ export function MasterAnalysis() {
   const sel = seats.find((m: any) => m.id === focus)
   const status = it.current_status?.[0]
   const timeline = [...it.timeline_event].filter((t: any) => !track || t.track === track).sort((a: any, b: any) => b.date.localeCompare(a.date))
-  const days = status ? Math.ceil((Date.parse(status.deadline_estimate) - Date.now()) / 86400000) : null
+  const deadlineEstimate = status?.deadline_estimate
+  const days = deadlineEstimate ? Math.ceil((Date.parse(deadlineEstimate) - Date.now()) / 86400000) : null
   return (
     <div className="view">
       <h1>Caso Master</h1>
@@ -46,7 +47,9 @@ export function MasterAnalysis() {
             <div className="insp-kind">Agora</div>
             <h3>{status.title}</h3>
             <p className="small">Recebidos em {fmtDate(status.received_on)} · {status.responsible}</p>
-            <p className="small">Prazo de {status.deadline_days} dias: estimado para <b>{fmtDate(status.deadline_estimate)}</b>{days != null && (days >= 0 ? ` (faltam ${days} dias)` : ' (prazo estimado vencido)')}. {status.deadline_note}</p>
+            {(deadlineEstimate || status.deadline_note) && (
+              <p className="small">{deadlineEstimate && <>Prazo de {status.deadline_days} dias: estimado para <b>{fmtDate(deadlineEstimate)}</b>{days != null && (days >= 0 ? ` (faltam ${days} dias)` : ' (prazo estimado vencido)')}. </>}{status.deadline_note}</p>
+            )}
             <SrcList sources={status.sources} />
           </div>
           <div>

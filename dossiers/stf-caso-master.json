@@ -544,9 +544,7 @@
    "payload": {
     "title": "PF entrega relatórios complementares a Fachin, segundo a imprensa",
     "received_on": "2026-12-09",
-    "deadline_days": 10,
-    "deadline_estimate": "2026-12-13",
-    "deadline_note": "A estimativa de 13 de dezembro se refere ao prazo original da PF, não ao da PGR. A imprensa noticiou que a PF entregou os relatórios a Fachin em 9 de dezembro, antes da data estimada. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há prazo confirmado para a manifestação da PGR, nem decisão de abrir inquérito contra os ministros.",
+    "deadline_note": "O prazo original de dez dias, estimado até 13 de dezembro, era para a PF, não para a PGR. Segundo a imprensa, a PF concluiu a entrega antes do prazo estimado. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há prazo confirmado para a manifestação da PGR, nem decisão de abrir inquérito contra os ministros.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {

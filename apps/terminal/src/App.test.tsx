@@ -187,6 +187,24 @@ describe('Plataforma modular', () => {
     expect(await screen.findByText('· Opinião')).toBeInTheDocument()
   })
 
+  it('mostra a entrega dos relatórios da PF sem contagem regressiva', async () => {
+    mockFetch({ '/v1/dossies/stf-caso-master': { items: {
+      minister: [], procedure_actor: [], impeachment_step: [], timeline_event: [],
+      current_status: [{
+        title: 'PF entrega relatórios complementares a Fachin',
+        received_on: '2026-12-09',
+        deadline_note: 'Não há prazo confirmado para a manifestação da PGR.',
+        possible_outcomes: [], sources: [],
+      }],
+    } } })
+    useStore.setState({ view: 'analises', analysisId: 'caso-master' })
+    renderApp()
+    expect(await screen.findByRole('heading', { name: 'PF entrega relatórios complementares a Fachin' })).toBeInTheDocument()
+    expect(screen.getByText(/Recebidos em 09\/12\/2026/)).toBeInTheDocument()
+    expect(screen.getByText('Não há prazo confirmado para a manifestação da PGR.')).toBeInTheDocument()
+    expect(screen.queryByText(/estimado para|faltam .* dias|prazo estimado vencido/)).not.toBeInTheDocument()
+  })
+
   it('cria outra análise, conserva suas notas e prepara uma pergunta sem enviar automaticamente', async () => {
     useStore.setState({ view: 'analises' })
     const app = renderApp()

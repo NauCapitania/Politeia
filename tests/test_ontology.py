@@ -115,7 +115,7 @@ def test_master_and_2027_are_proceedings_on_the_map(factory):
         race = s.get(M.Proceeding, "prc_presidencia_senado_2027")
         estimates = s.scalars(select(M.Estimate)).all()
         links = s.scalars(select(M.NewsLink).where(M.NewsLink.news_item_id == "nws_pgr")).all()
-    assert pgr.competence_id == "cmp_pgr_denuncia_ministro_stf" and deadline.basis == "politeia_estimate"
+    assert pgr.competence_id == "cmp_pgr_denuncia_ministro_stf" and deadline is None
     assert cited and all(p.epistemic_status == "press_report" for p in cited)
     assert race.competence_id == "cmp_senadores_elegem_presidente"
     assert estimates and {e.label for e in estimates} == {"inferência"}
@@ -154,9 +154,8 @@ def test_api_exposes_the_map(api):
     assert all(h["office_id"] != "off_membro_comissao" for h in d["holdings"])
     assert all(h["sources"] for h in d["holdings"] if h["origin"] == "mandate")
     master = next(p for p in d["proceedings"] if p["id"] == "prc_master_relatorios_pf")
-    assert master["deadlines"][0]["due_on"] == "2026-12-13" and master["news"][0]["url"].endswith("pgr-relatorios")
+    assert master["deadlines"] == [] and master["news"][0]["url"].endswith("pgr-relatorios")
     assert all(st["sources"] for st in master["steps"] if st["status"] == "done")
-    assert "CBN projeta para 2027" in master["deadlines"][0]["note"]
     assert any(s["outlet"] == "CBN" and s["kind"] == "analysis" for s in master["sources"])
     assert not any(s["outlet"] == "CBN" and s["kind"] == "analysis"
                    for st in master["steps"] if st["status"] == "done" for s in st["sources"])
@@ -234,6 +233,10 @@ def test_december_9_master_dossier_updates_and_fine_correction(api):
 def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
     master = api.get("/v1/dossies/stf-caso-master").json()
     assert master["as_of"] >= "2026-12-10"
+    status = master["items"]["current_status"][0]
+    assert status["received_on"] == "2026-12-09"
+    assert "deadline_estimate" not in status
+    assert "CBN projeta para 2027" in status["deadline_note"]
     timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
     expected = {
         "tl_master_67": {("2026-12-09", "O Globo", "press_report"),
