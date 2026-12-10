@@ -231,6 +231,39 @@ def test_december_9_master_dossier_updates_and_fine_correction(api):
     assert {"stp_tl_master_62", "stp_tl_master_63", "stp_tl_master_64", "stp_tl_master_66"}.isdisjoint(steps)
 
 
+def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-10"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_67": {("2026-12-09", "O Globo", "press_report"),
+                         ("2026-12-09", "Folha de S.Paulo", "press_report")},
+        "tl_master_68": {("2026-12-09", "Portal de Notícias do STF", "official")},
+        "tl_master_69": {("2026-12-09", "Agência Senado", "official")},
+        "tl_master_70": {("2026-12-09", "Correio Braziliense", "press_report")},
+        "tl_master_71": {("2026-12-10", "CNN Brasil", "press_report")},
+    }
+    for item_id, sources in expected.items():
+        assert sources <= {(s["date"], s["outlet"], s["kind"]) for s in timeline[item_id]["sources"]
+                           if s["url"].startswith("https://")}
+    assert "não é prova de ilícito" in timeline["tl_master_67"]["text"]
+    assert timeline["tl_master_71"]["status"] == "press_report"
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert "stp_tl_master_67" in steps
+    assert {"stp_tl_master_68", "stp_tl_master_69", "stp_tl_master_70", "stp_tl_master_71"}.isdisjoint(steps)
+
+    senate = api.get("/v1/dossies/presidencia-2027").json()
+    assert senate["as_of"] >= "2026-12-09"
+    contest = senate["items"]["contest"][0]
+    assert "aliados de Marinho dizem ter 38 apoios declarados e projetam chegar a 44" in contest["note"]
+    assert "Alcolumbre buscava uma reunião reservada com Valdemar Costa Neto" in contest["note"]
+    sources = {(s["outlet"], s["kind"]) for s in contest["sources"]
+               if s["date"] == "2026-12-09" and s["url"].startswith("https://")}
+    assert {("Revista Oeste", "press_report"), ("Poder360", "press_report")} <= sources
+
+
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     doc = json.loads(ONTOLOGY_FILE.read_text(encoding="utf-8"))
     doc["competences"][0]["legal_basis"] = "lei_inexistente"
