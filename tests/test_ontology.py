@@ -115,7 +115,7 @@ def test_master_and_2027_are_proceedings_on_the_map(factory):
         race = s.get(M.Proceeding, "prc_presidencia_senado_2027")
         estimates = s.scalars(select(M.Estimate)).all()
         links = s.scalars(select(M.NewsLink).where(M.NewsLink.news_item_id == "nws_pgr")).all()
-    assert pgr.competence_id == "cmp_pgr_denuncia_ministro_stf" and deadline.basis == "politeia_estimate"
+    assert pgr.competence_id == "cmp_pgr_denuncia_ministro_stf" and deadline is None
     assert cited and all(p.epistemic_status == "press_report" for p in cited)
     assert race.competence_id == "cmp_senadores_elegem_presidente"
     assert estimates and {e.label for e in estimates} == {"inferência"}
@@ -154,9 +154,8 @@ def test_api_exposes_the_map(api):
     assert all(h["office_id"] != "off_membro_comissao" for h in d["holdings"])
     assert all(h["sources"] for h in d["holdings"] if h["origin"] == "mandate")
     master = next(p for p in d["proceedings"] if p["id"] == "prc_master_relatorios_pf")
-    assert master["deadlines"][0]["due_on"] == "2026-12-13" and master["news"][0]["url"].endswith("pgr-relatorios")
+    assert master["deadlines"] == [] and master["news"][0]["url"].endswith("pgr-relatorios")
     assert all(st["sources"] for st in master["steps"] if st["status"] == "done")
-    assert "CBN projeta para 2027" in master["deadlines"][0]["note"]
     assert any(s["outlet"] == "CBN" and s["kind"] == "analysis" for s in master["sources"])
     assert not any(s["outlet"] == "CBN" and s["kind"] == "analysis"
                    for st in master["steps"] if st["status"] == "done" for s in st["sources"])
@@ -229,6 +228,43 @@ def test_december_9_master_dossier_updates_and_fine_correction(api):
     steps = {step["id"] for step in proceeding["steps"]}
     assert "stp_tl_master_65" in steps
     assert {"stp_tl_master_62", "stp_tl_master_63", "stp_tl_master_64", "stp_tl_master_66"}.isdisjoint(steps)
+
+
+def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-10"
+    status = master["items"]["current_status"][0]
+    assert status["received_on"] == "2026-12-09"
+    assert "deadline_estimate" not in status
+    assert "CBN projeta para 2027" in status["deadline_note"]
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_67": {("2026-12-09", "O Globo", "press_report"),
+                         ("2026-12-09", "Folha de S.Paulo", "press_report")},
+        "tl_master_68": {("2026-12-09", "Portal de Notícias do STF", "official")},
+        "tl_master_69": {("2026-12-09", "Agência Senado", "official")},
+        "tl_master_70": {("2026-12-09", "Correio Braziliense", "press_report")},
+        "tl_master_71": {("2026-12-10", "CNN Brasil", "press_report")},
+    }
+    for item_id, sources in expected.items():
+        assert sources <= {(s["date"], s["outlet"], s["kind"]) for s in timeline[item_id]["sources"]
+                           if s["url"].startswith("https://")}
+    assert "não é prova de ilícito" in timeline["tl_master_67"]["text"]
+    assert timeline["tl_master_71"]["status"] == "press_report"
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert "stp_tl_master_67" in steps
+    assert {"stp_tl_master_68", "stp_tl_master_69", "stp_tl_master_70", "stp_tl_master_71"}.isdisjoint(steps)
+
+    senate = api.get("/v1/dossies/presidencia-2027").json()
+    assert senate["as_of"] >= "2026-12-09"
+    contest = senate["items"]["contest"][0]
+    assert "aliados de Marinho dizem ter 38 apoios declarados e projetam chegar a 44" in contest["note"]
+    assert "Alcolumbre buscava uma reunião reservada com Valdemar Costa Neto" in contest["note"]
+    sources = {(s["outlet"], s["kind"]) for s in contest["sources"]
+               if s["date"] == "2026-12-09" and s["url"].startswith("https://")}
+    assert {("Revista Oeste", "press_report"), ("Poder360", "press_report")} <= sources
 
 
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):

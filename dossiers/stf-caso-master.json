@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -542,11 +542,9 @@
    "id": "status_pgr",
    "kind": "current_status",
    "payload": {
-    "title": "Fachin dá 10 dias à PF para complementar 4 relatórios",
-    "received_on": "2026-11-23",
-    "deadline_days": 10,
-    "deadline_estimate": "2026-12-13",
-    "deadline_note": "O prazo de dez dias é para a equipe técnica da PF na Operação Compliance Zero, não para a PGR. A data de 13 de dezembro é uma estimativa do Politeia em dias corridos a partir da decisão de 3 de dezembro. A CBN estima a entrega por volta de 14 de dezembro, salvo prorrogação, e informa que a PGR terá até 15 dias após a entrega para emitir novo parecer. Com o recesso do STF, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos contra Alexandre de Moraes, Dias Toffoli, André Mendonça e Nunes Marques e a definição do relator. Não há data confirmada para a manifestação de mérito da PGR, nem decisão de abrir inquérito contra os ministros.",
+    "title": "PF entrega relatórios complementares a Fachin, segundo a imprensa",
+    "received_on": "2026-12-09",
+    "deadline_note": "O prazo original de dez dias, estimado até 13 de dezembro, era para a PF, não para a PGR. Segundo a imprensa, a PF concluiu a entrega antes do prazo estimado. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há prazo confirmado para a manifestação da PGR, nem decisão de abrir inquérito contra os ministros.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -617,6 +615,12 @@
      "outlet": "CBN",
      "date": "2026-12-04",
      "kind": "analysis"
+    },
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/pf-envia-relatorios-do-master-com-indicios-de-crimes-contra-moraes-tofolli-e-nunes-marques.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-09",
+     "kind": "press_report"
     }
    ]
   },
@@ -1905,6 +1909,106 @@
      "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/moraes-fux-e-nunes-marques-vao-fazer-primeira-analise-da-proposta-de-gilmar-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
      "outlet": "O Globo",
      "date": "2026-12-09",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_67",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-09",
+    "text": "Segundo O Globo e a Folha, investigadores da Operação Compliance Zero enviaram diretamente a Edson Fachin relatórios complementares que apontam indícios de possíveis crimes envolvendo Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. Sobre André Mendonça, a PF não identificou fato de aparente relevância penal. A PF não indicou quais seriam os crimes nem pediu a abertura de inquéritos. Segundo a Folha, os relatórios citam mensagens de visualização única de Daniel Vorcaro a Moraes, suspeitas de repasses de pelo menos R$ 35 milhões a Toffoli por meio do resort Tayayá e festas para Nunes Marques. Menção em relatório policial não é prova de ilícito.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/pf-envia-relatorios-do-master-com-indicios-de-crimes-contra-moraes-tofolli-e-nunes-marques.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-09",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-09",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_68",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-09",
+    "text": "Edson Fachin manteve a prisão preventiva de Henrique Vorcaro, pai de Daniel Vorcaro, e negou o pedido de prisão domiciliar humanitária na Petição 15.978.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisao-preventiva-do-pai-de-daniel-vorcaro-investigado-no-caso-master/",
+     "outlet": "Portal de Notícias do STF",
+     "date": "2026-12-09",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_69",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-09",
+    "text": "A Comissão de Segurança Pública do Senado aprovou uma visita externa para ouvir Daniel Vorcaro, se ele concordar, e convidou os delegados Daniel Cola e Wedson Cajé. As datas ainda não foram definidas.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "senado"
+   },
+   "sources": [
+    {
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/csp-deve-ouvir-vorcaro-e-delegados-da-pf-afastados-de-investigacao-do-master",
+     "outlet": "Agência Senado",
+     "date": "2026-12-09",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_70",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-09",
+    "text": "Segundo o Correio Braziliense, a CLDF aprovou por 17 votos a 7 o projeto do GDF que autoriza a venda das ações que dão o controle do BRB. A preferência é pela federalização via Caixa; a privatização é a alternativa. Uma emenda preserva os empregos dos funcionários. A aprovação não transfere o controle do banco por si só.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552052-cldf-aprova-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb.html",
+     "outlet": "Correio Braziliense",
+     "date": "2026-12-09",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_71",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Segundo apuração da CNN Brasil, Edson Fachin deve enviar os relatórios complementares à PGR com prazo de 15 dias. Paulo Gonet teria sinalizado disposição para pedir a abertura de inquéritos, e a relatoria do caso pode voltar a André Mendonça. A reportagem não confirma o encaminhamento, o início do prazo, pedido de inquérito nem mudança de relatoria.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-devem-ser-encaminhados-a-pgr/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-10",
      "kind": "press_report"
     }
    ]
