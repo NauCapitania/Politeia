@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -542,9 +542,9 @@
    "id": "status_pgr",
    "kind": "current_status",
    "payload": {
-    "title": "PF entrega relatórios complementares a Fachin, segundo a imprensa",
-    "received_on": "2026-12-09",
-    "deadline_note": "O prazo original de dez dias, estimado até 13 de dezembro, era para a PF, não para a PGR. Segundo a imprensa, a PF concluiu a entrega antes do prazo estimado. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há prazo confirmado para a manifestação da PGR, nem decisão de abrir inquérito contra os ministros.",
+    "title": "Fachin encaminha à PGR os quatro relatórios complementares da PF",
+    "received_on": "2026-12-10",
+    "deadline_note": "O prazo original de dez dias era para a PF, que entregou os complementos a Fachin em 9 de dezembro. A imprensa noticiou a expectativa de 15 dias para a manifestação da PGR, mas a cobertura da remessa não confirmou a fixação desse prazo. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há decisão de abrir inquérito contra os ministros.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -620,6 +620,18 @@
      "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/pf-envia-relatorios-do-master-com-indicios-de-crimes-contra-moraes-tofolli-e-nunes-marques.ghtml",
      "outlet": "O Globo",
      "date": "2026-12-09",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.redetv.uol.com.br/presidente-do-stf-encaminhara-a-pgr-relatorios-complementares-da-pf-sobre-ministros-citados-no-caso-banco-master/",
+     "outlet": "RedeTV!",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pgr-vai-decidir-se-pede-inqueritos-contra-moraes-toffoli-e-kassio/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-11",
      "kind": "press_report"
     }
    ]
@@ -2008,6 +2020,131 @@
     {
      "url": "https://www.cnnbrasil.com.br/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-devem-ser-encaminhados-a-pgr/",
      "outlet": "CNN Brasil",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_72",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Segundo o Vero Notícias, o presidente da CLDF, Wellington Luiz, enviou à governadora Celina Leão, para sanção, o projeto que autoriza a transferência do controle do BRB. O envio não equivale à sanção nem à transferência do controle.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://veronoticias.com/politica/cldf-envia-a-sancao-projeto-que-permite-venda-do-controle-do-brb/",
+     "outlet": "Vero Notícias",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_73",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Segundo o Metrópoles, em parecer enviado ao STF, Paulo Gonet apoiou a prorrogação da investigação sobre servidores do Banco Central por haver diligências pendentes. Também se manifestou contra pedidos de anulação de entrevistas da PF e de retirada de um relatório policial dos autos. A manifestação não equivale a uma decisão do STF.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/master-pgr-defende-ampliar-prazo-de-investigacao-sobre-servidores-do-bc",
+     "outlet": "Metrópoles",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_74",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Segundo o Metrópoles, em parecer enviado ao STF, Paulo Gonet se manifestou contra a retirada da tornozeleira eletrônica de Belline Santana, ex-chefe do Departamento de Supervisão Bancária do Banco Central. Trata-se da posição da PGR, não de nova decisão do STF.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/caso-master-gonet-quer-que-ex-chefe-do-bc-continue-usando-tornozeleira",
+     "outlet": "Metrópoles",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_75",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Edson Fachin devolveu a André Mendonça a relatoria da investigação principal da Operação Compliance Zero (Pet 15.556). Os relatórios sobre menções a ministros do STF seguiram em autos próprios, separados da investigação principal e mantidos na Presidência.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
+     "outlet": "JOTA",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_76",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Edson Fachin encaminhou à PGR os quatro relatórios complementares da PF sobre menções a Alexandre de Moraes, Dias Toffoli, Kassio Nunes Marques e André Mendonça. A remessa não abre inquéritos; cabe a Paulo Gonet avaliar se os pede.",
+    "status": "official_reported",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-ministros-do-stf/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-10",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pgr-vai-decidir-se-pede-inqueritos-contra-moraes-toffoli-e-kassio/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_77",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-10",
+    "text": "Segundo o JOTA, Edson Fachin marcou para 14 de dezembro a sessão administrativa do STF que analisará proposta de Gilmar Mendes para restringir a atuação de policiais e militares nos gabinetes dos ministros, com exceção para atividades de segurança. A marcação da sessão não equivale à aprovação da proposta.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
+     "outlet": "JOTA",
      "date": "2026-12-10",
      "kind": "press_report"
     }

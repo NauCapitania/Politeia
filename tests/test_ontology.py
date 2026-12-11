@@ -234,7 +234,7 @@ def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
     master = api.get("/v1/dossies/stf-caso-master").json()
     assert master["as_of"] >= "2026-12-10"
     status = master["items"]["current_status"][0]
-    assert status["received_on"] == "2026-12-09"
+    assert status["received_on"] == "2026-12-10"
     assert "deadline_estimate" not in status
     assert "CBN projeta para 2027" in status["deadline_note"]
     timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
