@@ -1731,6 +1731,23 @@
    ]
   },
   {
+   "id": "cl2027_efraim_41",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Efraim Filho",
+   "position": "Rogério Marinho",
+   "statement": "Segundo o SBT News, o coordenador da campanha de Rogério Marinho afirmou contar com 41 votos, propôs um revezamento com Tereza Cristina (Marinho em 2027–2028 e Tereza em 2029–2030) e disse esperar uma definição na primeira quinzena de janeiro. A contagem é da campanha e não confirma votos no escrutínio secreto.",
+   "claim_type": "declaration",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/campanha-de-marinho-diz-ter-41-votos-e-quer-revezar-presidencia-com-tereza",
+     "outlet": "SBT News",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
    "id": "cl2027_davi_55",
    "topic": "presidencia_2027_apoio",
    "subject_label": "Davi Alcolumbre",

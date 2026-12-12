@@ -1487,8 +1487,9 @@
    "kind": "timeline_event",
    "payload": {
     "date": "2026-12-02",
-    "text": "Segundo a CNN Brasil, Edson Fachin levou ao plenário virtual do STF a prisão preventiva de Augusto Lima, ex-sócio de Daniel Vorcaro; o julgamento vai de 11 a 18 de dezembro e decide se a prisão é mantida ou revogada.",
+    "text": "Segundo a CNN Brasil, Edson Fachin pautou para 11 a 18 de dezembro, no plenário virtual do STF, o julgamento sobre a manutenção ou revogação da prisão preventiva de Augusto Lima, ex-sócio de Daniel Vorcaro.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "stf"
    },
    "sources": [
@@ -2146,6 +2147,88 @@
      "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
      "outlet": "JOTA",
      "date": "2026-12-10",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_78",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-11",
+    "text": "Segundo a CNN Brasil e a Folha, o STF retirou de pauta o julgamento da prisão preventiva de Augusto Lima, previsto no plenário virtual até 18 de dezembro, após a devolução da relatoria a André Mendonça. A análise deve ser feita pela Segunda Turma, ainda sem data marcada.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/master-stf-adia-analise-da-prisao-de-augusto-lima-apos-troca-de-relatoria/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/devolucao-do-caso-master-para-mendonca-suspende-julgamento-da-prisao-de-augusto-lima-pelo-stf.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_79",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-11",
+    "text": "Segundo o g1, Augusto Lima foi internado no DF Star após passar mal na Papudinha. O boletim médico citado na reportagem informou diagnóstico de epilepsia.",
+    "status": "fact_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/augusto-lima-ex-ceo-do-banco-master-e-internado-em-brasilia-apos-mal-estar.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_80",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-11",
+    "text": "Em nota oficial, o STF informou que a devolução da PET 15.556 a André Mendonça foi decidida na PET 16.704. As questões institucionais tratadas nas PETs 16.662 e 16.704 continuam submetidas ao Plenário.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/",
+     "outlet": "Portal de Notícias do STF",
+     "date": "2026-12-11",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_81",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-11",
+    "text": "Segundo o Valor, a sessão administrativa virtual de 14 de dezembro sobre a proposta de Gilmar Mendes de restringir a atuação de policiais e militares nos gabinetes vai de 0h a 23h59, e a aprovação exige maioria absoluta (seis votos). Na Comissão de Regimento, só Alexandre de Moraes se manifestou, a favor da proposta.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://valor.globo.com/politica/noticia/2026/12/11/stf-ira-analisar-segunda-feira-proposta-para-vetar-delegados-da-pf-em-gabinetes-de-ministros.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-11",
      "kind": "press_report"
     }
    ]
