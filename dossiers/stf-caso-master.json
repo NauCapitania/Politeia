@@ -1489,6 +1489,7 @@
     "date": "2026-12-02",
     "text": "Segundo a CNN Brasil, Edson Fachin pautou para 11 a 18 de dezembro, no plenário virtual do STF, o julgamento sobre a manutenção ou revogação da prisão preventiva de Augusto Lima, ex-sócio de Daniel Vorcaro.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "stf"
    },
    "sources": [
@@ -2157,6 +2158,7 @@
     "date": "2026-12-11",
     "text": "Segundo a CNN Brasil e a Folha, o STF retirou de pauta o julgamento da prisão preventiva de Augusto Lima, previsto no plenário virtual até 18 de dezembro, após a devolução da relatoria a André Mendonça. A análise deve ser feita pela Segunda Turma, ainda sem data marcada.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "stf"
    },
    "sources": [

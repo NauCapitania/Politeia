@@ -290,8 +290,8 @@ def test_december_11_dossier_updates_keep_procedural_facts_and_campaign_claims_s
     ontology = api.get("/v1/ontologia").json()
     proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     steps = {step["id"] for step in proceeding["steps"]}
-    assert {"stp_tl_master_44", "stp_tl_master_78"} <= steps
-    assert {"stp_tl_master_79", "stp_tl_master_80", "stp_tl_master_81"}.isdisjoint(steps)
+    assert "tl_master_44" in timeline
+    assert {f"stp_tl_master_{number}" for number in (44, 78, 79, 80, 81)}.isdisjoint(steps)
 
     senate = api.get("/v1/presidencia/2027").json()
     claim = next(c for c in senate["claims"] if c["id"] == "cl2027_efraim_41")
