@@ -267,6 +267,42 @@ def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
     assert {("Revista Oeste", "press_report"), ("Poder360", "press_report")} <= sources
 
 
+def test_december_11_dossier_updates_keep_procedural_facts_and_campaign_claims_separate(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_78": ("official_reported", "Segunda Turma, ainda sem data marcada",
+                         {("CNN Brasil", "press_report"), ("Folha de S.Paulo", "press_report")}),
+        "tl_master_79": ("fact_reported", "boletim médico",
+                         {("g1", "press_report")}),
+        "tl_master_80": ("official_reported", "PETs 16.662 e 16.704",
+                         {("Portal de Notícias do STF", "official")}),
+        "tl_master_81": ("official_reported", "maioria absoluta (seis votos)",
+                         {("Valor Econômico", "press_report")}),
+    }
+    for item_id, (status, excerpt, sources) in expected.items():
+        item = timeline[item_id]
+        assert item["status"] == status
+        assert excerpt in item["text"]
+        assert item["date"] == "2026-12-11"
+        assert sources == {(s["outlet"], s["kind"]) for s in item["sources"]
+                           if s["date"] == item["date"] and s["url"].startswith("https://")}
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert {"stp_tl_master_44", "stp_tl_master_78"} <= steps
+    assert {"stp_tl_master_79", "stp_tl_master_80", "stp_tl_master_81"}.isdisjoint(steps)
+
+    senate = api.get("/v1/presidencia/2027").json()
+    claim = next(c for c in senate["claims"] if c["id"] == "cl2027_efraim_41")
+    assert claim["subject_label"] == "Efraim Filho"
+    assert claim["claim_type"] == "declaration"
+    assert claim["stated_on"] == "2026-12-11"
+    assert "41 votos" in claim["statement"]
+    assert "não confirma votos no escrutínio secreto" in claim["statement"]
+    assert {s["outlet"] for s in claim["sources"] if s["url"].startswith("https://")} == {"SBT News"}
+
+
 def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     doc = json.loads(ONTOLOGY_FILE.read_text(encoding="utf-8"))
     doc["competences"][0]["legal_basis"] = "lei_inexistente"
