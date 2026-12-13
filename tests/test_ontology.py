@@ -234,7 +234,7 @@ def test_december_10_dossiers_distinguish_reported_events_from_projections(api):
     master = api.get("/v1/dossies/stf-caso-master").json()
     assert master["as_of"] >= "2026-12-10"
     status = master["items"]["current_status"][0]
-    assert status["received_on"] == "2026-12-10"
+    assert status["received_on"] >= "2026-12-10"
     assert "deadline_estimate" not in status
     assert "CBN projeta para 2027" in status["deadline_note"]
     timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
@@ -317,6 +317,8 @@ def test_december_12_dossier_updates_keep_reports_and_archiving_in_context(api):
     master = api.get("/v1/dossies/stf-caso-master").json()
     assert master["as_of"] >= "2026-12-12"
     status = master["items"]["current_status"][0]
+    assert status["received_on"] == "2026-12-11"
+    assert "remeteu os relatórios em 10 de dezembro" in status["deadline_note"]
     assert "cerca de 220 páginas" in status["deadline_note"]
     assert "CBN projeta para 2027" in status["deadline_note"]
     timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
