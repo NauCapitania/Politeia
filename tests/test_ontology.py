@@ -311,3 +311,33 @@ def test_curated_file_rejects_competence_without_legal_basis(tmp_path):
     with pytest.raises(OntologyError, match="legal_basis"):
         read_ontology(bad)
     assert read_ontology()["competences"]
+
+
+def test_december_12_dossier_updates_keep_reports_and_archiving_in_context(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-12"
+    status = master["items"]["current_status"][0]
+    assert "cerca de 220 páginas" in status["deadline_note"]
+    assert "CBN projeta para 2027" in status["deadline_note"]
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_82": ("2026-12-11", "official_reported", "23h59 de 16 de dezembro",
+                         {("Folha de S.Paulo", "press_report")}),
+        "tl_master_83": ("2026-12-12", "fact_reported", "não é prova de ilícito",
+                         {("Folha de S.Paulo", "press_report")}),
+        "tl_master_84": ("2026-12-12", "official_reported", "não é juízo sobre as suspeitas",
+                         {("g1", "press_report")}),
+    }
+    for item_id, (date, status_value, excerpt, sources) in expected.items():
+        item = timeline[item_id]
+        assert item["date"] == date
+        assert item["status"] == status_value
+        assert excerpt in item["text"]
+        assert sources == {(s["outlet"], s["kind"]) for s in item["sources"]
+                           if s["date"] == date and s["url"].startswith("https://")}
+    assert any(s["outlet"] == "CNN Brasil" and s["date"] == "2026-12-13"
+               for s in timeline["tl_master_82"]["sources"])
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert {f"stp_tl_master_{number}" for number in (82, 83, 84)}.isdisjoint(steps)

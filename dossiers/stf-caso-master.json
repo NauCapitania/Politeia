@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -544,7 +544,7 @@
    "payload": {
     "title": "Fachin encaminha à PGR os quatro relatórios complementares da PF",
     "received_on": "2026-12-10",
-    "deadline_note": "O prazo original de dez dias era para a PF, que entregou os complementos a Fachin em 9 de dezembro. A imprensa noticiou a expectativa de 15 dias para a manifestação da PGR, mas a cobertura da remessa não confirmou a fixação desse prazo. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há decisão de abrir inquérito contra os ministros.",
+    "deadline_note": "O prazo original de dez dias era para a PF, que entregou os complementos a Fachin em 9 de dezembro. A imprensa noticiou a expectativa de 15 dias para a manifestação da PGR, mas a cobertura da remessa não confirmou a fixação desse prazo. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há decisão de abrir inquérito contra os ministros. Segundo a Folha, Fachin disse em 11 de dezembro que a PGR recebeu o material nesse dia; interlocutores da cúpula da PGR afirmam que um dos relatórios tem cerca de 220 páginas e que a análise não deve ser rápida. O recesso do Judiciário começa em 20 de dezembro.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -631,6 +631,12 @@
     {
      "url": "https://www.cnnbrasil.com.br/politica/pgr-vai-decidir-se-pede-inqueritos-contra-moraes-toffoli-e-kassio/",
      "outlet": "CNN Brasil",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nao-descarta-retomar-analise-de-caso-moraes-na-proxima-semana-mas-aponta-pendencias.shtml",
+     "outlet": "Folha de S.Paulo",
      "date": "2026-12-11",
      "kind": "press_report"
     }
@@ -2229,6 +2235,69 @@
      "url": "https://valor.globo.com/politica/noticia/2026/12/11/stf-ira-analisar-segunda-feira-proposta-para-vetar-delegados-da-pf-em-gabinetes-de-ministros.ghtml",
      "outlet": "Valor Econômico",
      "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_82",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-11",
+    "text": "Segundo a Folha, Edson Fachin afirmou que \"não há como assegurar\" a retomada, em 17 de dezembro, do julgamento sobre a investigação de Alexandre de Moraes: é preciso aguardar a devolução da vista por Flávio Dino, cujo prazo termina às 23h59 de 16 de dezembro, e a manifestação da PGR, que recebeu os relatórios complementares nesse dia. Em 13 de dezembro, a CNN Brasil informou que ainda não havia sessão marcada.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nao-descarta-retomar-analise-de-caso-moraes-na-proxima-semana-mas-aponta-pendencias.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-11",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-13",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_83",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-12",
+    "text": "Segundo a Folha, a PF encerrou em maio de 2024, sem ouvir nenhum envolvido, um inquérito sobre suspeita de fraude na venda do curso de medicina da Ulbra a um fundo ligado ao Master (Calêndula), e a íntegra dos autos foi enviada a Daniel Vorcaro por Luiz Phillipi Mourão, o Sicário, um mês depois. A PF no Rio Grande do Sul diz que não houve materialidade porque a venda saiu do plano de recuperação judicial; a Aelbra diz que o inquérito foi arquivado sem indiciamentos; a defesa de Vorcaro contesta a licitude da extração do celular. A reportagem não é prova de ilícito.",
+    "status": "fact_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/pf-encerrou-inquerito-sobre-fraude-em-universidade-ligada-ao-master-sem-ouvir-nenhum-envolvido.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-12",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_84",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-12",
+    "text": "Segundo o g1, o MPF em São Paulo arquivou a notícia de fato de quase 70 entidades sobre suposta exploração sexual de mulheres atribuída a Daniel Vorcaro porque os mesmos fatos já constam de petição sigilosa no STF. O arquivamento não é juízo sobre as suspeitas, e cabe recurso em dez dias.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/pedido-para-investigar-vorcaro-por-suspeita-de-exploracao-sexual-de-mulheres-e-arquivado-porque-caso-ja-e-analisado-no-stf-diz-mpf.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-12",
      "kind": "press_report"
     }
    ]
