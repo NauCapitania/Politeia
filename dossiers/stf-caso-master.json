@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-12",
+ "as_of": "2026-12-14",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2298,6 +2298,82 @@
      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/pedido-para-investigar-vorcaro-por-suspeita-de-exploracao-sexual-de-mulheres-e-arquivado-porque-caso-ja-e-analisado-no-stf-diz-mpf.ghtml",
      "outlet": "g1",
      "date": "2026-12-12",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_85",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-13",
+    "text": "Segundo VEJA, a 1ª Vara Cível de Belo Horizonte negou os pedidos de Daniel Vorcaro para suspender a cobrança pelo Bradesco de R$ 887 mil em faturas de cartão de crédito e para realizar perícia contábil. A juíza encerrou a instrução e abriu prazo de 15 dias para as alegações finais. É um processo cível distinto das investigações do caso Master.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://veja.abril.com.br/brasil/cobranca-de-divida-de-cartoes-de-credito-de-vorcaro-avanca-na-justica/",
+     "outlet": "VEJA",
+     "date": "2026-12-13",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_86",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-14",
+    "text": "Segundo o PlatôBR, o prazo regimental de 90 dias da vista de Flávio Dino termina na terça-feira, 15 de dezembro, e Edson Fachin admite pautar a retomada para quarta-feira, 16. Quando Dino pediu vista, o placar da questão de ordem de Gilmar Mendes estava em 4 a 3 para julgar separadamente os casos de Alexandre de Moraes e André Mendonça.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://platobr.com.br/o-que-aguarda-o-stf-na-ultima-semana-antes-do-recesso-do-judiciario",
+     "outlet": "PlatôBR",
+     "date": "2026-12-14",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_87",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-14",
+    "text": "O UOL informa que o prazo da vista de Flávio Dino termina na quarta-feira, 16 de dezembro, um dia depois da data citada pelo PlatôBR. Segundo o UOL, a devolução dos autos apenas libera o caso para inclusão na pauta do Plenário; cabe a Edson Fachin definir a data da retomada.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/dino-pode-devolver-na-quarta-16-processo-sobre-moraes-no-caso-master.ghtm",
+     "outlet": "UOL",
+     "date": "2026-12-14",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_88",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-14",
+    "text": "Segundo a CNN Brasil, o STF começa a analisar em sessão administrativa virtual de 24 horas a proposta de Gilmar Mendes de alterar o Regimento Interno para vedar a atuação de policiais e militares como assessores nos gabinetes. A Corte tem ao menos cinco delegados da PF cedidos, incluindo os que atuam nos gabinetes de Alexandre de Moraes e André Mendonça. A pauta é administrativa e não faz parte do caso Master.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-14",
      "kind": "press_report"
     }
    ]

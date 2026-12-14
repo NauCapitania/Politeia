@@ -343,3 +343,25 @@ def test_december_12_dossier_updates_keep_reports_and_archiving_in_context(api):
     proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     steps = {step["id"] for step in proceeding["steps"]}
     assert {f"stp_tl_master_{number}" for number in (82, 83, 84)}.isdisjoint(steps)
+
+
+def test_december_14_dossier_distinguishes_vista_reports_from_proceeding_steps(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-14"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_85": ("2026-12-13", "official_reported", "processo cível distinto", "VEJA"),
+        "tl_master_86": ("2026-12-14", "press_report", "terça-feira, 15 de dezembro", "PlatôBR"),
+        "tl_master_87": ("2026-12-14", "press_report", "quarta-feira, 16 de dezembro", "UOL"),
+        "tl_master_88": ("2026-12-14", "official_reported", "sessão administrativa virtual", "CNN Brasil"),
+    }
+    for item_id, (date, status, excerpt, outlet) in expected.items():
+        item = timeline[item_id]
+        assert (item["date"], item["status"], item["project_as_step"]) == (date, status, False)
+        assert excerpt in item["text"]
+        assert any(source["url"].startswith("https://") and
+                   (source["outlet"], source["date"], source["kind"]) == (outlet, date, "press_report")
+                   for source in item["sources"])
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])
