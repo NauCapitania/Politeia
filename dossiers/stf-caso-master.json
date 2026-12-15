@@ -2423,6 +2423,7 @@
     "date": "2026-12-15",
     "text": "O g1 noticiou que a PGR pediu e Edson Fachin autorizou, antes de devolver a relatoria a André Mendonça, o bloqueio de mais de R$ 15 bilhões em fundos ligados a investigados do Banco Master. Os valores foram rastreados a partir da delação de João Carlos Mansur, fundador da Reag, e incluem recursos na estrutura Astralo, cujo cotista final está nas Bahamas, e cerca de R$ 80 milhões ligados a Augusto Lima. A ordem foi encaminhada ao Banco Central e à CVM.",
     "status": "official_reported",
+    "project_as_step": false,
     "track": "caso"
    },
    "sources": [
