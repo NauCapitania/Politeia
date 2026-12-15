@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2374,6 +2374,101 @@
      "url": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
      "outlet": "CNN Brasil",
      "date": "2026-12-14",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_89",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-14",
+    "text": "Segundo a CNN Brasil, o STF formou maioria de 6 a 1 na sessão administrativa virtual para vedar a atuação de delegados da PF nos gabinetes dos ministros. Edson Fachin, Gilmar Mendes, Flávio Dino, Cristiano Zanin, Alexandre de Moraes e Dias Toffoli votaram a favor; Luiz Fux divergiu. O pedido de vista de André Mendonça suspendeu a proclamação do resultado até a devolução do voto, com prazo de até 90 dias.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/stf-julga-atuacao-de-delegados-em-gabinetes-de-ministros/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-14",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_90",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-14",
+    "text": "Segundo fontes da PGR ouvidas pela CBN, Paulo Gonet deve deixar para 2027 a conclusão da análise dos relatórios da PF sobre as relações de ministros do STF com Daniel Vorcaro. A PGR não descarta pedir diligências complementares; a reportagem não indica prazo oficial.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://cbn.globo.com/politica/noticia/2026/12/14/pgr-deixara-conclusao-da-analise-dos-relatorios-da-pf-de-relacoes-dos-ministros-do-stf-com-vorcaro-para-2027.ghtml",
+     "outlet": "CBN",
+     "date": "2026-12-14",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_91",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "O g1 noticiou que a PGR pediu e Edson Fachin autorizou, antes de devolver a relatoria a André Mendonça, o bloqueio de mais de R$ 15 bilhões em fundos ligados a investigados do Banco Master. Os valores foram rastreados a partir da delação de João Carlos Mansur, fundador da Reag, e incluem recursos na estrutura Astralo, cujo cotista final está nas Bahamas, e cerca de R$ 80 milhões ligados a Augusto Lima. A ordem foi encaminhada ao Banco Central e à CVM.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_92",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "Segundo a CNN Brasil, a PF marcou para 15 de dezembro, na Papudinha, o depoimento de Daniel Vorcaro no inquérito sobre supostas vantagens indevidas ao senador Jaques Wagner (PT-BA). A PF também pretende questioná-lo sobre sua relação com Rui Costa. A reportagem não confirma a realização da oitiva.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/vorcaro-depoe-a-pf-nesta-terca-15-sobre-relacao-com-jaques-no-caso-master/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_93",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "A Folha de S.Paulo revelou diálogos de Daniel Vorcaro com Fábio Faria extraídos pela PF do celular do banqueiro. As mensagens discutem uma possível ação contra a revista piauí a ser assinada por Viviane Barci e mencionam a necessidade de aval de Alexandre de Moraes. Moraes e o escritório não se manifestaram à Folha, e Faria negou ter tratado do assunto com o ministro.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-15",
      "kind": "press_report"
     }
    ]
