@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2469,6 +2469,119 @@
      "url": "https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml",
      "outlet": "Folha de S.Paulo",
      "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_94",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "A Polícia Federal deflagrou a 12ª fase da Operação Compliance Zero, com 11 mandados de busca e apreensão no Piauí, em São Paulo, em Minas Gerais, no Maranhão e no Distrito Federal. Os dez alvos foram proibidos de deixar o país e de manter contato entre si e devem entregar os passaportes em até 24 horas. Segundo o g1, Edson Fachin autorizou as buscas, que tiveram entre os alvos o ex-governador do DF Ibaneis Rocha (MDB), no contexto da investigação sobre operações entre o BRB e o Banco Master. A defesa de Ibaneis negou que ele tenha sido responsável pelas decisões do BRB no caso.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-12a-fase-da-operacao-compliance-zero",
+     "outlet": "Polícia Federal",
+     "date": "2026-12-15",
+     "kind": "official"
+    },
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/pf-deflagra-12a-fase-da-operacao-compliance-zero.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_95",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "Segundo o iG, a Polícia Federal cancelou o depoimento de Daniel Vorcaro que seria realizado por videoconferência na Papudinha, no inquérito que apura sua relação com o senador Jaques Wagner (PT-BA). A CNN Brasil noticiou que a PF também pretendia perguntar sobre Rui Costa (PT). Até a publicação da reportagem do iG, a PF não havia informado o motivo do cancelamento nem uma nova data.",
+    "status": "fact_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://ultimosegundo.ig.com.br/2026-12-15/pf-cancela-depoimento-de-daniel-vorcaro-na-papudinha.html",
+     "outlet": "iG",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/vorcaro-depoe-a-pf-nesta-terca-15-sobre-relacao-com-jaques-no-caso-master/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_96",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "Luiz Fux pediu vista no plenário virtual do STF e interrompeu, por até 90 dias, o julgamento do mandado de segurança de Alessandro Vieira (MDB-SE) para obrigar o presidente do Senado, Davi Alcolumbre, a instalar a CPI do Banco Master. No momento do pedido de vista, o placar era de 4 a 0 pela rejeição: Cristiano Zanin, Gilmar Mendes, Dias Toffoli e André Mendonça, este com ressalvas.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cartacapital.com.br/justica/fux-pede-vista-e-interrompe-julgamento-sobre-instalacao-da-cpi-do-banco-master/",
+     "outlet": "CartaCapital",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.estadao.com.br/politica/fux-pede-vista-e-trava-julgamento-de-acao-para-obrigar-senado-a-instalar-cpi-do-master-nprp/",
+     "outlet": "Estadão",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_97",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "Segundo a CNN Brasil, André Mendonça determinou que a Procuradoria-Geral da República se manifeste sobre o pedido da EFB, liquidante do Banco Master, para receber os R$ 2,2 bilhões bloqueados em nome de Henrique Vorcaro. O governo do Distrito Federal pede que o mesmo valor seja destinado ao BRB para ressarcir o banco pelos prejuízos das operações investigadas.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/mendonca-pede-parecer-da-pgr-sobre-r-22-bi-disputados-por-master-e-brb/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-15",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_98",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Segundo a CNN Brasil, o prazo da vista de Flávio Dino termina às 23h59 de 16 de dezembro. Se os autos não forem devolvidos até esse horário, o processo fica automaticamente liberado para voltar ao plenário, mas Edson Fachin ainda não marcou a retomada. O placar está em 4 a 3 contra reunir os processos sobre Alexandre de Moraes e André Mendonça; o plenário ainda não analisou o conteúdo do relatório da Polícia Federal.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-16",
      "kind": "press_report"
     }
    ]
