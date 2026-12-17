@@ -365,3 +365,39 @@ def test_december_14_dossier_distinguishes_vista_reports_from_proceeding_steps(a
     ontology = api.get("/v1/ontologia").json()
     proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])
+
+
+def test_december_17_dossiers_distinguish_returned_vista_from_reporting(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-17"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_99": ("2026-12-16", "CNN Brasil", "press_report", "devolveu a vista na PET 16.662"),
+        "tl_master_100": ("2026-12-16", "Portal de Notícias do STF", "official", "98,63%"),
+        "tl_master_101": ("2026-12-16", "Valor Econômico", "press_report", "não comprovam ilícito"),
+        "tl_master_102": ("2026-12-16", "Central Piauí", "press_report", "entregou o passaporte"),
+        "tl_master_103": ("2026-12-16", "Valor Econômico", "press_report", "não indica prazo oficial"),
+        "tl_master_104": ("2026-12-17", "SBT News", "press_report", "não entrou na pauta"),
+    }
+    for item_id, (date, outlet, kind, excerpt) in expected.items():
+        item = timeline[item_id]
+        assert item["date"] == date
+        assert excerpt in item["text"]
+        assert any(source["url"].startswith("https://") and
+                   (source["outlet"], source["date"], source["kind"]) == (outlet, date, kind)
+                   for source in item["sources"])
+
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    steps = {step["id"] for step in proceeding["steps"]}
+    assert steps & {f"stp_{item_id}" for item_id in expected} == {"stp_tl_master_99"}
+
+    senate = api.get("/v1/dossies/presidencia-2027").json()
+    assert senate["as_of"] >= "2026-12-16"
+    contest = senate["items"]["contest"][0]
+    assert "conta 48 votos para Alcolumbre" in contest["note"]
+    assert "não votos confirmados" in contest["note"]
+    assert "55 pedidos de impeachment" in contest["note"]
+    assert any(source["url"].startswith("https://apublica.org/") and
+               (source["outlet"], source["date"], source["kind"]) == ("Agência Pública", "2026-12-16", "press_report")
+               for source in contest["sources"])
