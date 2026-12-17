@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2582,6 +2582,119 @@
      "url": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/",
      "outlet": "CNN Brasil",
      "date": "2026-12-16",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_99",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Segundo a CNN Brasil, Flávio Dino devolveu a vista na PET 16.662, sobre a questão de ordem de Gilmar Mendes para reunir os casos de Alexandre de Moraes e André Mendonça. O placar é de 4 a 3 contra a reunião; cabe a Edson Fachin pautar a retomada.",
+    "status": "official_reported",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-16",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_100",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Em nota sobre a 12ª fase da Operação Compliance Zero, o STF informou que a decisão de Edson Fachin foi assinada em 24 de novembro e cumprida em 15 de dezembro, com dez investigados. Segundo a PF, houve triangulação na aquisição de 98,63% das ações do BRB ofertadas por meio de três fundos entre julho e agosto de 2024. Freixo Júnior, conhecido como Mineiro, ficou fora das diligências por ter colaborado com a investigação.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/compliance-zero-nova-fase-apura-suspeitas-de-irregularidades-envolvendo-brb-e-banco-master/",
+     "outlet": "Portal de Notícias do STF",
+     "date": "2026-12-16",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_101",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Segundo o Valor, a decisão de Edson Fachin tornada pública cita mensagem de Thiago Claudino, ex-assessor de Hugo Motta, afirmando que Ibaneis Rocha teria concordado em agilizar a compra do Master pelo BRB. A decisão cita Leonardo Valverde, conhecido como Dr. Léo, como destinatário de supostas “encomendas” em dinheiro entre 2024 e 2025. As menções não comprovam ilícito; a defesa de Ibaneis nega responsabilidade.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://valor.globo.com/politica/noticia/2026/12/16/pf-aponta-mensagem-que-indica-aval-de-ibaneis-para-acelerar-compra-do-master-pelo-brb.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-16",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_102",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Segundo a defesa de Ibaneis Rocha, ouvida pelo Central Piauí, o ex-governador entregou o passaporte à Polícia Federal em cumprimento à medida cautelar da 12ª fase da Operação Compliance Zero.",
+    "status": "fact_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://centralpiaui.com.br/noticias/policia/ibaneis-rocha-entrega-passaporte-a-pf-apos-operacao-que-investiga-banco-master-28587.html",
+     "outlet": "Central Piauí",
+     "date": "2026-12-16",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_103",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-16",
+    "text": "Segundo o Valor, a PGR usará o recesso do Judiciário para analisar os relatórios da PF sobre ministros do STF, e Edson Fachin e Alexandre de Moraes não devem dividir o plantão no período. A reportagem não indica prazo oficial para manifestação da PGR.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://valor.globo.com/politica/noticia/2026/12/16/fachin-e-moraes-no-devem-dividir-planto-judicirio-no-recesso-do-stf.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-16",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_104",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo o SBT News, a questão de ordem sobre reunir os casos de Alexandre de Moraes e André Mendonça não entrou na pauta da última sessão de julgamentos do STF em 2026, em 17 de dezembro. A retomada deve ficar para 2027, ainda sem data definida.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-julgamento-sobre-moraes-e-mendonca-e-liberado-apos-fim-da-vista",
+     "outlet": "SBT News",
+     "date": "2026-12-17",
      "kind": "press_report"
     }
    ]
