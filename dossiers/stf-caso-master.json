@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -544,7 +544,7 @@
    "payload": {
     "title": "Fachin encaminha à PGR os quatro relatórios complementares da PF",
     "received_on": "2026-12-11",
-    "deadline_note": "O prazo original de dez dias era para a PF, que entregou os complementos a Fachin em 9 de dezembro. A imprensa noticiou a expectativa de 15 dias para a manifestação da PGR, mas a cobertura da remessa não confirmou a fixação desse prazo. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos. Não há decisão de abrir inquérito contra os ministros. Fachin remeteu os relatórios em 10 de dezembro; segundo a Folha, a PGR os recebeu em 11 de dezembro, e interlocutores da cúpula da PGR afirmam que um dos relatórios tem cerca de 220 páginas e que a análise não deve ser rápida. O recesso do Judiciário começa em 20 de dezembro.",
+    "deadline_note": "O prazo original de dez dias era para a PF, que entregou os complementos a Fachin em 9 de dezembro. Fachin remeteu os relatórios em 10 de dezembro; segundo a Folha, a PGR os recebeu em 11 de dezembro, e interlocutores da cúpula da PGR afirmam que um dos relatórios tem cerca de 220 páginas e que a análise não deve ser rápida. Em despacho de 17 de dezembro, Fachin deu à PGR 15 dias para opinar sobre a análise conjunta dos relatórios e o rito dos pedidos envolvendo Alexandre de Moraes e André Mendonça, segundo O Globo e a Agência Brasil. A Agência Brasil informa que o recesso, de 20 de dezembro a 31 de janeiro, interrompe a contagem e projeta resposta para fevereiro. O despacho não define prazo para eventual denúncia ou abertura de inquérito. Em reportagem de 4 de dezembro, a CBN projeta para 2027 a decisão sobre eventual abertura de inquéritos, que ainda não foi tomada.",
     "responsible": "Paulo Gonet, o vice-PGR Hindemburgo Chateaubriand e outros dois subprocuradores, segundo a CNN Brasil",
     "possible_outcomes": [
      {
@@ -638,6 +638,18 @@
      "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nao-descarta-retomar-analise-de-caso-moraes-na-proxima-semana-mas-aponta-pendencias.shtml",
      "outlet": "Folha de S.Paulo",
      "date": "2026-12-11",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/caso-master-fachin-determina-manifestacao-da-pgr-sobre-analise-conjunta-de-relatorios-da-pf-sobre-ministros.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-17",
      "kind": "press_report"
     }
    ]
@@ -2694,6 +2706,150 @@
     {
      "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-julgamento-sobre-moraes-e-mendonca-e-liberado-apos-fim-da-vista",
      "outlet": "SBT News",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_105",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo O Globo e a Agência Brasil, Edson Fachin abriu prazo regimental de 15 dias para a PGR se manifestar sobre a análise conjunta dos relatórios da PF e o rito dos pedidos envolvendo Alexandre de Moraes e André Mendonça. A Agência Brasil informa que o recesso interrompe a contagem do prazo.",
+    "status": "press_report",
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/caso-master-fachin-determina-manifestacao-da-pgr-sobre-analise-conjunta-de-relatorios-da-pf-sobre-ministros.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_106",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo a C-Level Folha, a PF prendeu preventivamente Leonardo Valverde em Brasília após ele se apresentar ao retornar do exterior. A medida foi autorizada pelo STF. A PF apura se ele teria intermediado pagamentos de Daniel Vorcaro a Ibaneis Rocha; a defesa de Ibaneis nega responsabilidade por decisões do BRB sobre o Master.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-prende-empresario-apontado-como-intermediario-de-propina-de-vorcaro-para-ibaneis.shtml",
+     "outlet": "C-Level Folha",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_107",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo o g1, a defesa de Daniel Vorcaro pediu ao relator André Mendonça que o ex-banqueiro participe das audiências de conciliação sobre restituição de valores ao BRB. A defesa alega que Vorcaro é credor do banco e contesta o possível repasse de R$ 316 milhões ao BRB. A reportagem não informa decisão sobre o pedido.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_108",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "OsPoderes publicou mensagens extraídas pela PF em que Nelson Tanure discute com Daniel Vorcaro a divisão de participações e investimentos e se refere ao Banco Master como uma sociedade entre eles. A defesa de Tanure afirma que ele nunca teve participação societária no banco.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://ospoderes.com.br/brasil/tanure-sociedade-vorcaro-mensagens-master/",
+     "outlet": "OsPoderes",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_109",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-18",
+    "text": "A Folha de S.Paulo publicou mensagens e documentos segundo os quais Carlos Vieira Filho, advogado e filho do presidente da Caixa, negociou contrato com Daniel Vorcaro três meses antes de a Caixa Asset avaliar a compra de R$ 500 milhões em letras financeiras do Master. A operação não se concretizou. A Caixa afirma que a gestora tem autonomia e nega participação do presidente nas negociações; o escritório diz que o contato se limitou à advocacia.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_110",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo VEJA e Agência Brasil, o governo federal e o Governo do Distrito Federal fecharam um acordo para enfrentar a crise do BRB. A governadora Celina Leão afirmou que o banco permanecerá público e sob controle do Distrito Federal. O acordo prevê reorganizar parte dos ativos e passivos do banco e seria submetido ao ministro Luiz Fux, do STF; as reportagens não registram homologação.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://veja.abril.com.br/economia/acordo-para-salvar-o-brb-e-fechado-e-banco-permanecera-sob-controle-do-distrito-federal/",
+     "outlet": "VEJA",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-17",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_111",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-17",
+    "text": "Segundo o Estadão Conteúdo, o presidente do Banco Central, Gabriel Galípolo, defendeu o sigilo do trabalho da liquidante do Banco Master. Afirmou que liquidantes lidam com informações sigilosas das instituições financeiras e que o Banco Central cobrará o cumprimento da lei.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/galipolo-faz-ampla-defesa-de-trabalho-sigiloso-de-liquidante-do-banco-master.htm",
+     "outlet": "Estadão Conteúdo / UOL",
      "date": "2026-12-17",
      "kind": "press_report"
     }
