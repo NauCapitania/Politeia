@@ -401,3 +401,37 @@ def test_december_17_dossiers_distinguish_returned_vista_from_reporting(api):
     assert any(source["url"].startswith("https://apublica.org/") and
                (source["outlet"], source["date"], source["kind"]) == ("Agência Pública", "2026-12-16", "press_report")
                for source in contest["sources"])
+
+
+def test_december_19_dossiers_distinguish_reports_and_plans_from_proceeding_steps(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-19"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_112": ("2026-12-15", "official_reported", "R$ 995 milhões", {"Agência Brasil", "g1"}),
+        "tl_master_113": ("2026-12-18", "press_report", "21/10/2024", {"g1"}),
+        "tl_master_114": ("2026-12-18", "planned", "fevereiro de 2027", {"VEJA"}),
+        "tl_master_115": ("2026-12-18", "official_reported", "processo cível distinto", {"O Globo"}),
+    }
+    for item_id, (date, status, excerpt, outlets) in expected.items():
+        item = timeline[item_id]
+        assert (item["date"], item["status"], item["project_as_step"]) == (date, status, False)
+        assert excerpt in item["text"]
+        assert outlets == {s["outlet"] for s in item["sources"] if s["url"].startswith("https://") and
+                           (s["date"], s["kind"]) == ("2026-12-18", "press_report")}
+
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])
+
+    senate = api.get("/v1/dossies/presidencia-2027").json()
+    assert senate["as_of"] >= "2026-12-19"
+    contest = senate["items"]["contest"][0]
+    assert "busca 15 apoios entre PP, Republicanos e PSD" in contest["note"]
+    assert "meta de campanha, não de votos confirmados" in contest["note"]
+    claim = next(c for c in senate["claims"] if c["id"] == "cl2027_michelle_apoio_marinho")
+    assert (claim["claim_type"], claim["stated_on"], claim["position"]) == (
+        "declaration", "2026-12-17", "Rogério Marinho")
+    for entry in (contest, claim):
+        assert any(s["url"].startswith("https://noticias.r7.com/") and
+                   (s["outlet"], s["date"], s["kind"]) == ("R7", "2026-12-19", "analysis") for s in entry["sources"])
