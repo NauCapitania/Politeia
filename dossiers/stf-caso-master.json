@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2851,6 +2851,88 @@
      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/galipolo-faz-ampla-defesa-de-trabalho-sigiloso-de-liquidante-do-banco-master.htm",
      "outlet": "Estadão Conteúdo / UOL",
      "date": "2026-12-17",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_112",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-15",
+    "text": "Segundo a Agência Brasil e o g1, André Mendonça determinou o bloqueio de bens de Ibaneis Rocha e Antônio Rueda em decisão de 15/12, divulgada em 18/12. O limite de R$ 995 milhões vale para o conjunto do grupo que a decisão chama de “núcleo dirigente”, que também inclui Daniel Vorcaro e Paulo Henrique Costa. O bloqueio é cautelar e não implica condenação.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/bloqueio-de-bens-de-ibaneis-vorcaro-ex-brb-e-outros-investigados-e-de-quase-r-1-bilhao-veja-valores.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_113",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-18",
+    "text": "Em mensagens obtidas pela TV Globo e divulgadas pelo g1, Leonardo Valverde avisou Daniel Vorcaro, em 21/10/2024, de um encontro com Paulo Henrique Costa. A mensagem não comprova que o encontro ocorreu nem que houve ilícito.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/mensagens-leonardo-valverde-e-vorcaro.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_114",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-18",
+    "text": "Segundo VEJA, a senadora Damares Alves planeja ouvir Daniel Vorcaro em audiência pública de uma comissão do Senado em fevereiro de 2027 e pediu aval ao STF. A reportagem não confirma a realização da audiência.",
+    "status": "planned",
+    "project_as_step": false,
+    "track": "senado"
+   },
+   "sources": [
+    {
+     "url": "https://veja.abril.com.br/brasil/vorcaro-deve-falar-sobre-escandalo-do-master-em-sessao-transmitida-ao-vivo-a-todo-o-pais/",
+     "outlet": "VEJA",
+     "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_115",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-18",
+    "text": "O Globo noticiou que a 47ª Vara Cível do TJRJ rejeitou embargos de Yan Felix Hirano e YFJ Spider em ação contra Daniel Vorcaro, mantendo as restrições à produção de provas. A decisão pertence a um processo cível distinto da investigação no STF.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/justica-do-rio-mantem-restricoes-a-producao-de-provas-em-acao-que-envolve-vorcaro-e-o-master.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-18",
      "kind": "press_report"
     }
    ]
