@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2770,6 +2770,12 @@
      "outlet": "g1",
      "date": "2026-12-18",
      "kind": "press_report"
+    },
+    {
+     "url": "https://financialnews.com.br/post?name=vorcaro-pede-ao-stf-para-participar-de-conciliacao",
+     "outlet": "Financial News",
+     "date": "2026-12-19",
+     "kind": "press_report"
     }
    ]
   },
@@ -2933,6 +2939,44 @@
      "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/justica-do-rio-mantem-restricoes-a-producao-de-provas-em-acao-que-envolve-vorcaro-e-o-master.ghtml",
      "outlet": "O Globo",
      "date": "2026-12-18",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_116",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-19",
+    "text": "Segundo o Estadão, em reportagem publicada no Terra, Lula publicou em edição extra do DOU a medida provisória que cria um regime transitório para executar o acordo entre o Distrito Federal e a União homologado por Luiz Fux no STF. A MP autoriza a Caixa a emprestar R$ 3 bilhões ao BRB, com prazo de dez anos e remuneração de até 100% do CDI, e prevê transferir à gestão do DF os ativos do Master que permanecem no BRB. A medida tem efeito imediato, mas ainda precisa ser aprovada pelo Congresso, que retoma os trabalhos em fevereiro de 2027.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.terra.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb,79eecd907981c5ec5be3f8143823ee2apvxkx3dy.html",
+     "outlet": "Estadão / Terra",
+     "date": "2026-12-19",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_117",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-20",
+    "text": "Segundo o Metrópoles, a Polícia Federal afirmou à Câmara dos Deputados que não classificou formalmente como sigilosos por 100 anos os registros de visitas a Daniel Vorcaro na Superintendência em Brasília. A PF disse que restringiu o acesso com base na Lei de Acesso à Informação (LAI) para proteger dados pessoais dos visitantes.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/pf-diz-que-nunca-impos-sigilo-de-100-anos-as-visitas-de-vorcaro",
+     "outlet": "Metrópoles",
+     "date": "2026-12-20",
      "kind": "press_report"
     }
    ]
