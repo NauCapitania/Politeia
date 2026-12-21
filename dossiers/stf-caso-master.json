@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -2976,6 +2976,63 @@
     {
      "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/pf-diz-que-nunca-impos-sigilo-de-100-anos-as-visitas-de-vorcaro",
      "outlet": "Metrópoles",
+     "date": "2026-12-20",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_118",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-20",
+    "text": "Segundo o Consultor Jurídico, a defesa de Fabiano Zettel pediu acesso ao relatório final da PF sobre a chamada “Turma” de Daniel Vorcaro. Os advogados alegaram que ainda não haviam recebido o documento, embora a PGR tivesse recebido vista dos autos em 2 de dezembro. A reportagem não informa decisão sobre o pedido.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://conjur.com.br/2026-dez-20/defesa-de-cunhado-de-vorcaro-pede-ao-stf-envio-de-caso-ao-primeiro-grau/",
+     "outlet": "Consultor Jurídico",
+     "date": "2026-12-20",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_119",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-20",
+    "text": "Fontes da investigação disseram à VEJA que a PF identificou suspeitas de que as remessas aéreas de dinheiro investigadas no caso Master também teriam atendido a integrantes do Congresso. A coluna não identifica os supostos destinatários nem comprova os repasses.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://veja.abril.com.br/brasil/delivery-de-propina-do-master-citado-pela-pf-sobre-ibaneis-atendeu-figuroes-da-republica/",
+     "outlet": "VEJA (Robson Bonin)",
+     "date": "2026-12-20",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_120",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-20",
+    "text": "A Agência Brasil informou que o plano para o BRB prevê retirar do balanço do banco cerca de R$ 24 bilhões em obrigações associadas a depósitos judiciais. A efetivação do acordo ainda depende da adesão integral dos tribunais de Justiça do DF, de Alagoas, da Bahia, do Maranhão e da Paraíba.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+     "outlet": "Agência Brasil",
      "date": "2026-12-20",
      "kind": "press_report"
     }

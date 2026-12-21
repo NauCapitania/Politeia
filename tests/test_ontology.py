@@ -435,3 +435,25 @@ def test_december_19_dossiers_distinguish_reports_and_plans_from_proceeding_step
     for entry in (contest, claim):
         assert any(s["url"].startswith("https://noticias.r7.com/") and
                    (s["outlet"], s["date"], s["kind"]) == ("R7", "2026-12-19", "analysis") for s in entry["sources"])
+
+
+def test_december_21_master_dossier_keeps_press_reports_out_of_proceeding_steps(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-21"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_118": ("Consultor Jurídico", "press_report", "pediu acesso ao relatório final"),
+        "tl_master_119": ("VEJA (Robson Bonin)", "press_report", "não identifica os supostos destinatários"),
+        "tl_master_120": ("Agência Brasil", "official_reported", "adesão integral"),
+    }
+    for item_id, (outlet, status, excerpt) in expected.items():
+        item = timeline[item_id]
+        assert (item["date"], item["status"], item["project_as_step"]) == ("2026-12-20", status, False)
+        assert excerpt in item["text"]
+        assert any(s["url"].startswith("https://") and
+                   (s["outlet"], s["date"], s["kind"]) == (outlet, "2026-12-20", "press_report")
+                   for s in item["sources"])
+
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])
