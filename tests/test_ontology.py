@@ -457,3 +457,29 @@ def test_december_21_master_dossier_keeps_press_reports_out_of_proceeding_steps(
     ontology = api.get("/v1/ontologia").json()
     proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
     assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])
+
+
+def test_december_22_master_dossier_keeps_separate_proceedings_and_reports_out_of_steps(api):
+    master = api.get("/v1/dossies/stf-caso-master").json()
+    assert master["as_of"] >= "2026-12-22"
+    timeline = {item["id"]: item for item in master["items"]["timeline_event"]}
+    expected = {
+        "tl_master_121": ("2026-12-21", "official_reported", "Hugo Motta", "G1", "press_report"),
+        "tl_master_122": ("2026-12-22", "press_report", "R$ 43,7 milhões", "O Globo (Malu Gaspar)", "press_report"),
+        "tl_master_123": (
+            "2026-12-21", "press_report", "Renato Dias de Brito Gomes", "Folha de S.Paulo", "press_report",
+        ),
+        "tl_master_124": ("2026-12-21", "official", "ACO 3755", "STF", "official"),
+        "tl_master_125": ("2026-12-21", "official_reported", "2.567/2026", "Correio Braziliense", "press_report"),
+    }
+    for item_id, (date, status, excerpt, outlet, kind) in expected.items():
+        item = timeline[item_id]
+        assert (item["date"], item["status"], item["project_as_step"]) == (date, status, False)
+        assert excerpt in item["text"]
+        assert any(s["url"].startswith("https://") and
+                   (s["outlet"], s["date"], s["kind"]) == (outlet, date, kind)
+                   for s in item["sources"])
+
+    ontology = api.get("/v1/ontologia").json()
+    proceeding = next(p for p in ontology["proceedings"] if p["id"] == "prc_master_relatorios_pf")
+    assert {f"stp_{item_id}" for item_id in expected}.isdisjoint(step["id"] for step in proceeding["steps"])

@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3034,6 +3034,119 @@
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
      "outlet": "Agência Brasil",
      "date": "2026-12-20",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_121",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-21",
+    "text": "Segundo o G1 e a Folha de S.Paulo, o ministro André Mendonça autorizou em 18 de dezembro (revelado em 21/12), a pedido da PF e com concordância da PGR, a abertura de inquérito no STF para apurar a relação entre o presidente da Câmara, Hugo Motta (Republicanos-PB), e Daniel Vorcaro, a partir de mensagens no celular do ex-banqueiro sobre jatinho, hospedagem de US$ 211 mil em Lisboa (com Ciro Nogueira) e empréstimo para empresa da cunhada. Em nota, Motta afirmou que o inquérito demonstrará a correção de sua conduta.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml",
+     "outlet": "G1",
+     "date": "2026-12-21",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-21",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_122",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-22",
+    "text": "Segundo o Blog da Malu Gaspar (O Globo), diálogos extraídos pela PF do celular de Daniel Vorcaro indicam que o ex-banqueiro autorizou repasses de pelo menos R$ 43,7 milhões à ETC Participações (contrato de R$ 66 milhões; saldo devedor de R$ 86,8 milhões em outubro de 2025), de Bianca Medeiros, cunhada de Hugo Motta, sem dossiê de crédito e apenas com ações da empresa em garantia. Investigadores apuram se interlocuções de Motta sobre o FGC, a Fazenda e a venda ao BRB configuram atos de ofício; Motta afirma que sua conduta sempre foi correta.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/vorcaro-autorizou-repasses-de-pelo-menos-r-437-milhoes-a-empresa-de-cunhada-de-hugo-motta.ghtml",
+     "outlet": "O Globo (Malu Gaspar)",
+     "date": "2026-12-22",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_123",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-21",
+    "text": "Em depoimento à PF prestado em 17 de dezembro e enviado ao STF em 21 de dezembro, segundo Folha e Estadão, o ex-diretor do Banco Central Renato Dias de Brito Gomes relatou que Paulo Sérgio Neves de Souza intimidava colegas para barrar comunicação ao MPF sobre carteiras cedidas pelo Master ao BRB e o incluiu, sem aviso prévio, em telefonema com Belline Santana e Vorcaro para questionar exigências sobre documentos do BRB classificados como de “péssima qualidade”. As defesas de Paulo Sérgio e Belline negam intimidação, a ligação e irregularidades.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/ex-diretor-do-bc-diz-que-foi-ameacado-por-colega-para-evitar-denuncia-contra-vorcaro-ao-mp.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-21",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-diretor-do-banco-central-diz-a-pf-que-vorcaro-o-emparedou/",
+     "outlet": "Estadão",
+     "date": "2026-12-21",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_124",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-21",
+    "text": "O STF divulgou que Luiz Fux homologou em 19 de dezembro (ACO 3755) aditamento ao acordo União–DF sobre o BRB, submetendo depósitos judiciais (LC 151/2015 e EC 99/2017) ao regime transitório e dispensando limites legais e verificação da Secretaria do Tesouro Nacional para a operação de crédito prevista (linha de R$ 3 bilhões da Caixa). Em fato relevante à CVM, o BRB confirmou a adesão integral dos cinco Tribunais de Justiça, cumprindo a condição de eficácia do acordo.",
+    "status": "official",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-aditamento-a-acordo-entre-uniao-e-df-sobre-situacao-financeira-do-brb/",
+     "outlet": "STF",
+     "date": "2026-12-21",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.estadao.com.br/economia/brb-conclui-acordo-com-adesao-dos-cinco-tribunais-de-justica-do-pais/",
+     "outlet": "Estadão",
+     "date": "2026-12-21",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_125",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-21",
+    "text": "A governadora Celina Leão encaminhou à Câmara Legislativa do DF (CLDF), em regime de urgência, o Projeto de Lei nº 2.567/2026 para criar a empresa pública não financeira que assumirá depósitos judiciais, precatórios e RPVs do BRB e receberá os ativos ligados ao Banco Master pelo saldo contábil bruto; a votação em plenário foi pautada para quarta-feira (23/12).",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558147-celina-envia-a-cldf-projeto-que-cria-empresa-para-gerir-passivos-do-brb.html",
+     "outlet": "Correio Braziliense",
+     "date": "2026-12-21",
      "kind": "press_report"
     }
    ]
