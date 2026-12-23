@@ -3158,6 +3158,7 @@
     "date": "2026-12-23",
     "text": "Segundo Lauro Jardim (O Globo), a defesa de Daniel Vorcaro tem videoconferência marcada para 23 de dezembro, às 9h, com o relator André Mendonça no STF, na última tentativa de obter a soltura ainda em 2026.",
     "status": "fact_reported",
+    "project_as_step": false,
     "track": "caso"
    },
    "sources": [
