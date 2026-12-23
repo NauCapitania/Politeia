@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3147,6 +3147,100 @@
      "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558147-celina-envia-a-cldf-projeto-que-cria-empresa-para-gerir-passivos-do-brb.html",
      "outlet": "Correio Braziliense",
      "date": "2026-12-21",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_126",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo Lauro Jardim (O Globo), a defesa de Daniel Vorcaro tem videoconferência marcada para 23 de dezembro, às 9h, com o relator André Mendonça no STF, na última tentativa de obter a soltura ainda em 2026.",
+    "status": "fact_reported",
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/defesa-de-vorcaro-faz-ultima-tentativa-de-soltar-este-ano-o-megafraudador.ghtml",
+     "outlet": "O Globo (Lauro Jardim)",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_127",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo o Blog da Malu Gaspar (O Globo), o empreendimento Nova Paraíba, em João Pessoa, segue sem obras e sem pedido de licenciamento ambiental protocolado. A ETC Participações, de Bianca Medeiros, cunhada de Hugo Motta, recebeu do Banco Master ao menos R$ 43,7 milhões para o empreendimento. Bianca afirma que os recursos foram usados na compra do terreno e que o projeto está em andamento.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/empreendimento-que-recebeu-r-437-milhoes-de-vorcaro-a-pedido-de-hugo-motta-nao-saiu-do-papel.ghtml",
+     "outlet": "O Globo (Malu Gaspar)",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_128",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo o g1 DF, a CLDF marcou sessão extraordinária híbrida para 23 de dezembro, às 15h, para votar em regime de urgência o PL 2.567/2026, que cria uma empresa pública do DF para assumir obrigações do BRB e receber ativos ligados ao Banco Master. A votação do PL foi priorizada em lugar do segundo turno do Projeto de Emenda à Lei Orgânica sobre o BRB.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/23/camara-do-df-vota-projeto-que-cria-empresa-publica-para-assumir-dividas-do-brb-nesta-quarta.ghtml",
+     "outlet": "g1 DF",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_129",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo o Blog da Malu Gaspar (O Globo), mensagens extraídas pela PF do celular de Daniel Vorcaro indicam que ele discutiu com o então sócio Mauricio Quadrado, no início de 2024, um plano estimado em US$ 1 bilhão para assumir o controle da XP Investimentos e do Banco Inter. As mensagens mencionam reuniões com Guilherme Benchimol e Rubens Menin e citam Nelson Tanure. As tratativas não avançaram.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/vorcaro-discutiu-com-socio-do-master-comprar-xp-e-inter-com-tanure-e-rubens-menin.ghtml",
+     "outlet": "O Globo (Malu Gaspar)",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_130",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-22",
+    "text": "Segundo o g1 MT, a Justiça de Mato Grosso suspendeu os descontos de cartão consignado do Banco Master nos salários de servidores estaduais até o julgamento de tema repetitivo pelo STJ. A medida foi tomada em ação da PGE e da Seplag, após 93 reclamações.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/22/justica-suspende-descontos-de-cartao-consignado-do-banco-master-em-salarios-de-servidores-de-mt.ghtml",
+     "outlet": "g1 MT",
+     "date": "2026-12-22",
      "kind": "press_report"
     }
    ]
