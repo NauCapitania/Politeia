@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3242,6 +3242,82 @@
      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/22/justica-suspende-descontos-de-cartao-consignado-do-banco-master-em-salarios-de-servidores-de-mt.ghtml",
      "outlet": "g1 MT",
      "date": "2026-12-22",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_131",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo a CNN Brasil, em parecer ao ministro André Mendonça, o procurador-geral da República Paulo Gonet se manifestou contra a transferência ao BRB ou à liquidante do Banco Master dos R$ 2,2 bilhões bloqueados em nome de Henrique Moura Vorcaro, pai de Daniel Vorcaro, e contra a devolução imediata de R$ 12,2 bilhões ao BRB. Gonet sustentou que a destinação dos valores bloqueados depende do trânsito em julgado de eventual condenação criminal e que o BRB não tem preferência sobre os demais credores na liquidação.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pgr-e-contra-transferencia-de-r-22-bi-bloqueados-em-nome-do-pai-de-vorcaro/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_132",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo o g1 DF, em sessão extraordinária híbrida, a CLDF aprovou em primeiro e segundo turnos, por 17 votos a 7, o PL 2.567/2026, que autoriza a criação de uma estatal temporária para assumir passivos do BRB e receber ativos ligados ao Banco Master. Uma emenda ampliou o acesso da CLDF e do TCDF a documentos. O texto segue para sanção da governadora Celina Leão.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/23/camara-do-df-aprova-criacao-de-empresa-publica-para-assumir-dividas-do-brb.ghtml",
+     "outlet": "g1 DF",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_133",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo a Rádio Itatiaia, a defesa de Daniel Vorcaro protocolou novo pedido ao ministro André Mendonça, no STF, para que reavalie a prisão preventiva ainda no recesso e a substitua por medidas cautelares ou prisão domiciliar. A defesa alegou mais de nove meses de detenção sem denúncia e citou decisões de Mendonça na Operação Sem Desconto.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.itatiaia.com.br/politica/defesa-de-vorcaro-pede-a-mendonca-nova-analise-da-prisao-preventiva-durante-recesso-do-stf/",
+     "outlet": "Rádio Itatiaia",
+     "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_134",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-23",
+    "text": "Segundo o UOL, em carta aberta divulgada em 23 de dezembro, Nelson Tanure negou ter sido sócio, controlador ou administrador do Banco Master e contestou a interpretação das mensagens extraídas pela PF do celular de Daniel Vorcaro. Tanure citou documento da CVM de outubro de 2026 que, segundo ele, apontou ausência de indícios suficientes de atuação coordenada.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/tanure-nega-sociedade-no-master-e-contesta-mensagens-a-vorcaro.ghtm",
+     "outlet": "UOL",
+     "date": "2026-12-23",
      "kind": "press_report"
     }
    ]
