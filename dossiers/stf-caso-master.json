@@ -3329,7 +3329,7 @@
     "date": "2026-12-24",
     "text": "Segundo a CNN Brasil, o procurador-geral da República, Paulo Gonet, pediu em caráter cautelar que Edson Fachin reassuma imediatamente a relatoria e a supervisão de todos os processos do caso Banco Master. A investigação principal está sob a relatoria de André Mendonça desde 10 de dezembro. Gonet alegou risco de nulidade processual e de novas decisões monocráticas durante o recesso. Caso o pedido não seja acolhido, propôs novo sorteio que exclua os quatro ministros citados nos relatórios da PF encaminhados à PGR em 10 de dezembro: Alexandre de Moraes, Dias Toffoli, Kassio Nunes Marques e André Mendonça.",
     "status": "official_reported",
-    "project_as_step": true,
+    "project_as_step": false,
     "track": "stf"
    },
    "sources": [
