@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3318,6 +3318,56 @@
      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/tanure-nega-sociedade-no-master-e-contesta-mensagens-a-vorcaro.ghtm",
      "outlet": "UOL",
      "date": "2026-12-23",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_135",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-24",
+    "text": "Segundo a CNN Brasil, o procurador-geral da República, Paulo Gonet, pediu em caráter cautelar que Edson Fachin reassuma imediatamente a relatoria e a supervisão de todos os processos do caso Banco Master. A investigação principal está sob a relatoria de André Mendonça desde 10 de dezembro. Gonet alegou risco de nulidade processual e de novas decisões monocráticas durante o recesso. Caso o pedido não seja acolhido, propôs novo sorteio que exclua os quatro ministros citados nos relatórios da PF encaminhados à PGR em 10 de dezembro: Alexandre de Moraes, Dias Toffoli, Kassio Nunes Marques e André Mendonça.",
+    "status": "official_reported",
+    "project_as_step": true,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pgr-pede-que-fachin-retome-relatoria-e-supervisao-do-caso-master/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-24",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/pgr-propoe-excluir-quatro-ministros-de-eventual-sorteio-para-novo-relator-do-caso-master/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-25",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_136",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-24",
+    "text": "Segundo o g1 DF, a governadora Celina Leão sancionou a Lei nº 7.986/2026, publicada em edição extra do Diário Oficial do Distrito Federal. A lei autoriza a criação de uma empresa pública temporária, vinculada à Secretaria de Economia do DF, para assumir parte das obrigações do BRB e receber ativos ligados às operações com o Banco Master. O texto prevê um Fundo de Reserva Extraordinário, o repasse de 50% dos dividendos obrigatórios do BRB destinados ao DF e a possibilidade de o DF oferecer garantias a uma linha de liquidez de até R$ 3 bilhões para o banco. Na mesma data, o presidente do BRB, Nelson Souza, anunciou novo adiamento do balanço, pendente desde 2025, com previsão de publicação até o fim de janeiro de 2027, segundo o g1 DF e a CNN Brasil.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/governadora-celina-leao-sanciona-lei-que-cria-empresa-publica-para-assumir-dividas-do-brb.ghtml",
+     "outlet": "g1 DF",
+     "date": "2026-12-24",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-balanco-previsto-nesta-semana-e-adiado-para-janeiro/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-24",
      "kind": "press_report"
     }
    ]
