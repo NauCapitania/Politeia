@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3368,6 +3368,44 @@
      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-balanco-previsto-nesta-semana-e-adiado-para-janeiro/",
      "outlet": "CNN Brasil",
      "date": "2026-12-24",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_137",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-25",
+    "text": "Em nota divulgada em 25 de dezembro, reproduzida pelo G1, o presidente do STF, ministro Edson Fachin, afirmou que analisará o pedido cautelar do procurador-geral da República, Paulo Gonet, para reassumir a relatoria e a supervisão dos processos do caso Banco Master com «a serenidade, a responsabilidade e o rigor jurídico que a matéria exige». Fachin citou o princípio do juiz natural e a segurança jurídica e disse que se manifestará nos autos, sem antecipar decisão nem indicar prazo.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+     "outlet": "G1",
+     "date": "2026-12-25",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_138",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-26",
+    "text": "Segundo apuração da CNN Brasil, Edson Fachin deve se reunir nos próximos dias com o ministro André Mendonça antes de decidir sobre o pedido da PGR para retirar Mendonça da relatoria do caso Banco Master. Segundo a reportagem, Fachin avalia, neste momento, que Mendonça reúne condições éticas e técnicas para permanecer à frente das investigações.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-26",
      "kind": "press_report"
     }
    ]
