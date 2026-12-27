@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3406,6 +3406,44 @@
      "url": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/",
      "outlet": "CNN Brasil",
      "date": "2026-12-26",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_139",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-26",
+    "text": "O STF informou que o presidente do tribunal, ministro Edson Fachin, determinou em 26 de dezembro que o ministro André Mendonça seja cientificado do pedido da PGR, apresentado em 24 de dezembro na PET 16662, para mudar a relatoria do caso Banco Master. O prazo para manifestação é de cinco dias corridos, a contar de 7 de janeiro de 2027. Fachin considerou prudente garantir a manifestação prévia do ministro, e o despacho ressalva que a medida não implica o recebimento do requerimento, a definição de sua natureza jurídica ou a instauração de incidente processual; admissibilidade, cabimento, urgência e mérito serão analisados depois.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-abre-prazo-para-ministro-andre-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/",
+     "outlet": "Portal de Notícias do STF",
+     "date": "2026-12-26",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_140",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-27",
+    "text": "Em entrevista ao O Globo, o presidente do STF, ministro Edson Fachin, projetou que o tribunal terá condições de apreciar as questões sobre ministros no caso Banco Master entre a segunda quinzena de fevereiro e o fim de março de 2027, com julgamento conjunto das PETs 16662 e 16704 e das manifestações da PGR, e descartou qualquer «acordão» com o Congresso. Sobre um eventual impeachment de ministros no Senado, afirmou que traria «alguma turbulência institucional» e disse esperar que as circunstâncias sejam esclarecidas antes da instalação de qualquer procedimento, para evitar uma crise institucional grave.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/27/entrevista-os-problemas-estao-na-nossa-casa-e-nao-tera-acordao-com-congresso-de-maneira-alguma-diz-fachin-assista.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-27",
      "kind": "press_report"
     }
    ]
