@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3444,6 +3444,44 @@
      "url": "https://oglobo.globo.com/politica/noticia/2026/12/27/entrevista-os-problemas-estao-na-nossa-casa-e-nao-tera-acordao-com-congresso-de-maneira-alguma-diz-fachin-assista.ghtml",
      "outlet": "O Globo",
      "date": "2026-12-27",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_141",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-27",
+    "text": "Segundo a Folha de S.Paulo, Edson Fachin encerra 2026 mais isolado e sob críticas de diferentes alas do STF pela condução da crise do Banco Master. Ministros ouvidos pela reportagem descrevem sessões do plenário esvaziadas, ampla participação remota e atritos que persistem desde a sessão de 15 de setembro.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-27",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_142",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-28",
+    "text": "Em retrospectiva, o R7 reuniu os episódios da escalada do caso Banco Master no STF em 2026: a transferência da relatoria de Dias Toffoli para André Mendonça, a divulgação de mensagens atribuídas a Alexandre de Moraes, as decisões conflitantes sobre o comando da Polícia Federal nas investigações e a resistência interna ao código de conduta proposto por Fachin.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.r7.com/brasilia/retrospectiva-caso-banco-master-gera-disputas-no-stf-e-expoe-racha-entre-ministros-28122026/",
+     "outlet": "R7",
+     "date": "2026-12-28",
      "kind": "press_report"
     }
    ]

@@ -1,6 +1,6 @@
 {
  "dossier": "presidencia-2027",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "title": "Presidência do Senado 2027",
  "items": [
   {
@@ -1821,6 +1821,52 @@
      "url": "https://sbtnews.sbt.com.br/noticia/politica/campanha-de-marinho-diz-ter-41-votos-e-quer-revezar-presidencia-com-tereza",
      "outlet": "SBT News",
      "date": "2026-12-11",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_efraim_recesso",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Efraim Filho",
+   "position": "Rogério Marinho",
+   "statement": "Ao Painel da Folha, Efraim Filho (PL-PB), coordenador da campanha de Rogério Marinho (PL-RN), afirmou que o recesso interrompe a oferta de emendas, gabinetes e cargos em agências que ele atribui a Davi Alcolumbre. Alcolumbre nega a prática. Efraim disse que Marinho atraiu apoios em MDB, Podemos, PSD, PP e Republicanos sem dissidências públicas no PL e destacou que o apoio de Michelle Bolsonaro (PL-DF) ajuda na busca de unidade com Tereza Cristina (PP-MS). São declarações de campanha, não votos confirmados.",
+   "claim_type": "declaration",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml",
+     "outlet": "Folha de S.Paulo (Painel)",
+     "date": "2026-12-27",
+     "kind": "declaration"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_davi_33_apoios_publicos",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Davi Alcolumbre",
+   "position": "Davi Alcolumbre",
+   "statement": "O ND Mais contabilizou 33 apoios públicos a Davi Alcolumbre a partir das bancadas que anunciaram apoio: União Progressista (União Brasil–PP), 11; PT, 10; MDB, 8; e PSB, 4. O senador eleito Renato Casagrande (PSB-ES) foi um dos quatro signatários da nota do PSB, segundo O Capixaba. A conta fica oito abaixo dos 41 votos necessários na eleição secreta de 1º de fevereiro de 2027. O PL de Rogério Marinho terá 29 senadores, e Tereza Cristina (PP-MS) também disputa a presidência. A contagem de cadeiras das bancadas não confirma votos individuais.",
+   "claim_type": "press_report",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://ndmais.com.br/politica/quem-apoia-davi-alcolumbre-veja-como-esta-a-disputa-pela-presidencia-do-senado/",
+     "outlet": "ND Mais",
+     "date": "2026-12-27",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://ocapixaba.com.br/politica/2026/12/casagrande-se-alinha-a-alcolumbre-e-apoia-reeleicao-no-senado/",
+     "outlet": "O Capixaba",
+     "date": "2026-12-27",
      "kind": "press_report"
     }
    ]
