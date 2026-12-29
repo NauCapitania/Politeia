@@ -1,6 +1,6 @@
 {
  "dossier": "presidencia-2027",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "title": "Presidência do Senado 2027",
  "items": [
   {
@@ -1867,6 +1867,25 @@
      "url": "https://ocapixaba.com.br/politica/2026/12/casagrande-se-alinha-a-alcolumbre-e-apoia-reeleicao-no-senado/",
      "outlet": "O Capixaba",
      "date": "2026-12-27",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_kassab_favoritismo",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Gilberto Kassab",
+   "statement": "No Estúdio i, da GloboNews, Gilberto Kassab (PSD) disse considerar Davi Alcolumbre favorito à presidência do Senado em 2027. Segundo Kassab, Otto Alencar (PSD-BA) sinalizou que a bancada do PSD tende a apoiar Alcolumbre. Kassab avaliou que Tereza Cristina (PP-MS) pode ganhar força se Rogério Marinho (PL-RN) não demonstrar ter 41 votos. A avaliação não confirma apoio formal da bancada nem votos no escrutínio secreto.",
+   "claim_type": "declaration",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
+     "outlet": "Poder360",
+     "date": "2026-12-28",
      "kind": "press_report"
     }
    ]
