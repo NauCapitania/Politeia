@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3481,6 +3481,50 @@
     {
      "url": "https://noticias.r7.com/brasilia/retrospectiva-caso-banco-master-gera-disputas-no-stf-e-expoe-racha-entre-ministros-28122026/",
      "outlet": "R7",
+     "date": "2026-12-28",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_143",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-28",
+    "text": "Edson Fachin encaminhou aos ministros do STF uma proposta preliminar de emenda regimental para fortalecer a colegialidade. O texto impediria que decisões individuais suspendessem ou cassassem decisões de colegas ou de órgãos colegiados e prevê a submissão automática de cautelares individuais ao colegiado competente, que teria até cinco dias corridos após a decisão para iniciar o julgamento. O g1 relacionou a proposta aos conflitos de liminares sobre o caso Banco Master, em setembro, e a diplomação de Deltan Dallagnol, em dezembro. A proposta ainda não foi aprovada.",
+    "status": "official",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encaminha-aos-ministros-proposta-para-fortalecer-a-colegialidade/",
+     "outlet": "Portal de Notícias do STF",
+     "date": "2026-12-28",
+     "kind": "official"
+    },
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/28/fachin-propoe-regra-para-impedir-que-ministros-do-stf-derrubem-ou-suspendam-decisoes-de-colegas.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-28",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_144",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-28",
+    "text": "Segundo o JOTA, o Banco Central decretou 24 liquidações extrajudiciais em 2026, o maior número desde 2002. O PLP 281, que atualiza os regimes de resolução bancária, não avançou na Câmara após a rejeição do substitutivo em outubro. Segundo a reportagem, pesaram o caso Banco Master e a preocupação de parlamentares de que o texto permitisse ao Conselho Monetário Nacional determinar ao Fundo Garantidor de Créditos um socorro ao BRB. O projeto segue em tramitação.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/bc-bate-recorde-de-liquidacoes-desde-2002-ainda-sem-reformulacao-de-regimes-de-resolucao",
+     "outlet": "JOTA",
      "date": "2026-12-28",
      "kind": "press_report"
     }
