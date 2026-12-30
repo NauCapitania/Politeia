@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3527,6 +3527,56 @@
      "outlet": "JOTA",
      "date": "2026-12-28",
      "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_145",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-29",
+    "text": "Em 29 de dezembro, g1, Agência Brasil e Valor Econômico noticiaram que Daniel Vorcaro, ex-dono do Banco Master e preso preventivamente na Papudinha desde março, estava internado no Hospital DF Star, em Brasília, após sentir dores abdominais. O hospital informou que não havia previsão de alta, e a PMDF afirmou que ele permanecia sob escolta permanente, sem alteração da custódia. g1 e Valor situam a transferência em 28 de dezembro; a Agência Brasil, em 29. Segundo o Valor, a defesa prepara um novo pedido de soltura ao STF em razão do quadro de saúde, além do pedido apresentado em 23 de dezembro a André Mendonça, ainda pendente quando a reportagem foi publicada.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/daniel-vorcaro-e-levado-da-papuda-a-hospital-em-brasilia-apos-dores-abdominais-fortes.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-29",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
+     "outlet": "Agência Brasil",
+     "date": "2026-12-29",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://valor.globo.com/financas/noticia/2026/12/29/daniel-vorcaro-do-banco-master-e-levado-a-hospital-apos-sentir-dores-abdominais.ghtml",
+     "outlet": "Valor Econômico",
+     "date": "2026-12-29",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_146",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-29",
+    "text": "Em editorial, a Folha de S.Paulo criticou o pedido de 24 de dezembro do procurador-geral da República, Paulo Gonet, para retirar André Mendonça da relatoria do caso Banco Master. Na avaliação do jornal, atribuir a relatoria em definitivo a Edson Fachin não tem base constitucional, legal ou regimental e viola o princípio do juiz natural. O editorial também abordou o pedido subsidiário de novo sorteio sem Mendonça e outros três ministros.",
+    "status": "analysis",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/suspeicoes-no-caso-master-levam-a-pedido-insolito-de-gonet.shtml",
+     "outlet": "Folha de S.Paulo",
+     "date": "2026-12-29",
+     "kind": "analysis"
     }
    ]
   },

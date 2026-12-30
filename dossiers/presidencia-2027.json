@@ -1,6 +1,6 @@
 {
  "dossier": "presidencia-2027",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "title": "Presidência do Senado 2027",
  "items": [
   {
@@ -1886,6 +1886,25 @@
      "url": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
      "outlet": "Poder360",
      "date": "2026-12-28",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_alcolumbre_primeiro_turno",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Davi Alcolumbre",
+   "statement": "Segundo a Gazeta do Povo, aliados de Davi Alcolumbre avaliam uma interpretação do regimento que permitiria vencer a eleição de fevereiro de 2027 no primeiro turno com mais votos que cada adversário, sem atingir os 41 da maioria absoluta. Isso evitaria um segundo turno em que Rogério Marinho e Tereza Cristina poderiam somar forças. A reportagem relata preocupação na oposição de que a reeleição de Alcolumbre dificulte o avanço de pedidos de impeachment de ministros do STF. Trata-se de uma articulação de bastidores, não de uma regra adotada nem de votos confirmados no escrutínio secreto.",
+   "claim_type": "press_report",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://www.gazetadopovo.com.br/republica/disputa-pelo-senado-envolve-manobra-regimental-que-pode-travar-impeachment-no-stf/",
+     "outlet": "Gazeta do Povo",
+     "date": "2026-12-29",
      "kind": "press_report"
     }
    ]
