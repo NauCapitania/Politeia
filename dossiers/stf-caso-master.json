@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3577,6 +3577,44 @@
      "outlet": "Folha de S.Paulo",
      "date": "2026-12-29",
      "kind": "analysis"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_147",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-30",
+    "text": "Em boletim divulgado pelo g1, o Hospital DF Star informou que exames radiológicos identificaram gânglios abdominais aumentados em Daniel Vorcaro. Ele passou por biópsia dos gânglios guiada por tomografia, sem intercorrências. Segundo o hospital, Vorcaro estava clinicamente bem e seguia internado para exames, sem previsão de alta.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/30/daniel-vorcaro-continua-internado-e-passa-por-biopsia-em-hospital-em-brasilia.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_148",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-30",
+    "text": "Segundo o g1, a Procuradoria-Geral do DF apresentou manifestação ao ministro André Mendonça pedindo a restituição imediata ao BRB de R$ 3,37 bilhões bloqueados nas investigações do Banco Master (R$ 1,127 bilhão nas primeiras fases e R$ 2,245 bilhões em desdobramentos no STF). A PGDF pediu também R$ 831,9 mil e US$ 1,01 milhão apreendidos em espécie e bens e valores entregues, renunciados ou recuperados por acordos de colaboração premiada. Sustentou que o BRB, que considera a principal vítima, tem prioridade na restituição sem esperar o trânsito em julgado. Na mesma manifestação, defendeu a permanência de Mendonça na relatoria.",
+    "status": "official_reported",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/30/gdf-pede-ao-stf-devolucao-de-r-337-bilhoes-ao-brb-e-diz-que-demora-na-restituicao-traz-prejuizos.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-30",
+     "kind": "press_report"
     }
    ]
   },

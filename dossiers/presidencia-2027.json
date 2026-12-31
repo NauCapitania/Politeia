@@ -1,6 +1,6 @@
 {
  "dossier": "presidencia-2027",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "title": "Presidência do Senado 2027",
  "items": [
   {
@@ -1905,6 +1905,31 @@
      "url": "https://www.gazetadopovo.com.br/republica/disputa-pelo-senado-envolve-manobra-regimental-que-pode-travar-impeachment-no-stf/",
      "outlet": "Gazeta do Povo",
      "date": "2026-12-29",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_repercussao_dosimetria",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Disputa pela Presidência do Senado",
+   "statement": "Segundo o Estadão e O Globo, após Alexandre de Moraes negar a redução da pena de Jair Bolsonaro pela Lei da Dosimetria, Flávio Bolsonaro (PL-RJ) pediu voto aberto em Rogério Marinho (PL-RN) e criticou os senadores que cogitam apoiar Davi Alcolumbre (União-AP). Marinho defendeu a apuração de indícios de crimes de responsabilidade, que podem fundamentar pedidos de impeachment. Aliados de Alcolumbre ouvidos por O Globo minimizaram o risco de perda de votos na eleição de 1º de fevereiro de 2027. O pleito é secreto; as declarações não confirmam mudanças nas intenções de voto.",
+   "claim_type": "press_report",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://www.estadao.com.br/politica/flavio-bolsonaro-pede-voto-aberto-marinho-senado-defende-impeachment-moraes-nprp/",
+     "outlet": "Estadão",
+     "date": "2026-12-30",
+     "kind": "press_report"
+    },
+    {
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/30/aliados-de-alcolumbre-minimizam-risco-de-perda-de-votos-apos-decisao-de-moraes-e-veem-tentativa-de-marinho-de-polarizar-disputa-pelo-senado.ghtml",
+     "outlet": "O Globo",
+     "date": "2026-12-30",
      "kind": "press_report"
     }
    ]
