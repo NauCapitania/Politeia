@@ -1,6 +1,6 @@
 {
  "dossier": "presidencia-2027",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "title": "Presidência do Senado 2027",
  "items": [
   {
@@ -1930,6 +1930,44 @@
      "url": "https://oglobo.globo.com/politica/noticia/2026/12/30/aliados-de-alcolumbre-minimizam-risco-de-perda-de-votos-apos-decisao-de-moraes-e-veem-tentativa-de-marinho-de-polarizar-disputa-pelo-senado.ghtml",
      "outlet": "O Globo",
      "date": "2026-12-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_marinho_tereza_pos_dosimetria",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Disputa pela Presidência do Senado",
+   "statement": "Segundo o Blog do Valdo Cruz, no g1, após Alexandre de Moraes manter a pena de Jair Bolsonaro, aliados de Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) avaliaram que as duas candidaturas ganharam fôlego. Aliados de Davi Alcolumbre (União-AP) admitiram que a disputa ficou mais difícil, e interlocutores do governo Lula avaliaram que Tereza Cristina, mas não Marinho, poderia ganhar força. São avaliações de bastidores, não votos confirmados.",
+   "claim_type": "press_report",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
+     "outlet": "g1 — Blog do Valdo Cruz",
+     "date": "2026-12-31",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "cl2027_stf_disputa_acirrada",
+   "topic": "presidencia_2027_apoio",
+   "subject_label": "Disputa pela Presidência do Senado",
+   "statement": "Segundo a CNN Brasil, ministros do STF que acompanham a eleição avaliam que os apoios a Davi Alcolumbre e Rogério Marinho estão equilibrados. A reportagem relaciona a atenção da Corte à possibilidade de a disputa afetar pedidos de impeachment de ministros do STF, tema que Marinho defende discutir. A avaliação não confirma votos no pleito secreto nem o avanço de pedidos.",
+   "claim_type": "press_report",
+   "confidence": "medium",
+   "attributes": {
+    "project_as_step": false
+   },
+   "sources": [
+    {
+     "url": "https://www.cnnbrasil.com.br/politica/stf-ve-disputa-ainda-acirrada-a-presidencia-do-senado/",
+     "outlet": "CNN Brasil",
+     "date": "2026-12-31",
      "kind": "press_report"
     }
    ]

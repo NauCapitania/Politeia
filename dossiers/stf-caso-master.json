@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3614,6 +3614,63 @@
      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/30/gdf-pede-ao-stf-devolucao-de-r-337-bilhoes-ao-brb-e-diz-que-demora-na-restituicao-traz-prejuizos.ghtml",
      "outlet": "g1",
      "date": "2026-12-30",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_149",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-31",
+    "text": "Segundo o g1, Daniel Vorcaro recebeu alta do Hospital DF Star após passar por biópsia de gânglios abdominais aumentados e retornou ao 19º Batalhão da Polícia Militar (Papudinha). A defesa informou que ele aguardará o resultado da biópsia para definir o tratamento.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/31/daniel-vorcaro-tem-alta-apos-ser-internado-em-hospital-em-brasilia-com-dores-abdominais.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-31",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_150",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2026-12-31",
+    "text": "Em mensagem de fim de ano, o presidente do STF, Edson Fachin, afirmou que a confiança no Judiciário depende da conduta ética de seus integrantes e defendeu o fortalecimento da colegialidade no tribunal. O g1 situou a mensagem em meio à crise interna ligada ao caso Banco Master; Fachin não citou o caso no trecho sobre colegialidade.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "stf"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+     "outlet": "g1",
+     "date": "2026-12-31",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_151",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2027-01-01",
+    "text": "Segundo o g1, o BRB iniciou 2027 ainda endividado e sem divulgar balanços que permitam dimensionar o rombo ligado ao Banco Master. O banco aguardava a constituição da estatal temporária autorizada pela Lei distrital nº 7.986/2026, enquanto a medida provisória federal do acordo, já em vigor, ainda dependia de votação no Congresso.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+     "outlet": "g1",
+     "date": "2027-01-01",
      "kind": "press_report"
     }
    ]
