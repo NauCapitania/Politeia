@@ -1,6 +1,6 @@
 {
  "dossier": "stf-caso-master",
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "title": "STF e caso Banco Master",
  "disclaimer": "Menção em relatório ou reportagem não é prova de ilícito. O Politeia distingue fato oficial, cobertura jornalística, alegação e análise.",
  "items": [
@@ -3671,6 +3671,44 @@
      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
      "outlet": "g1",
      "date": "2027-01-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_152",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2027-01-01",
+    "text": "Em balanço dos prazos no STF para 2027, o Poder360 informou que a Polícia Federal tem até fevereiro para concluir os relatórios dos inquéritos 5.070, sobre o possível financiamento de Daniel Vorcaro à cinebiografia «Dark Horse», e 5.050, sobre a relação do senador Jaques Wagner com o ex-banqueiro. Ambos estão sob relatoria de André Mendonça, e o prazo foi prorrogado por Edson Fachin em novembro. Depois, caberá à PGR analisar eventuais indiciamentos.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "caso"
+   },
+   "sources": [
+    {
+     "url": "https://www.poder360.com.br/poder-justica/investigacoes-sobre-master-e-desvios-no-inss-devem-avancar-em-2027/",
+     "outlet": "Poder360",
+     "date": "2027-01-01",
+     "kind": "press_report"
+    }
+   ]
+  },
+  {
+   "id": "tl_master_153",
+   "kind": "timeline_event",
+   "payload": {
+    "date": "2027-01-02",
+    "text": "Levantamento do O Tempo na lista do Senado apontou 137 pedidos de impeachment contra ministros do STF aguardando análise. Dos 51 protocolados em 2026, 29 foram contra Alexandre de Moraes, 22 deles após o relatório da PF de 1º de setembro sobre mensagens de Daniel Vorcaro. Candidato à presidência do Senado, Rogério Marinho (PL-RN) afirmou que condicionará eventual andamento à avaliação de pertinência pela Advocacia da Casa.",
+    "status": "press_report",
+    "project_as_step": false,
+    "track": "senado"
+   },
+   "sources": [
+    {
+     "url": "https://www.otempo.com.br/politica/congresso/2027/1/2/direita-chega-ao-senado-com-137-pedidos-contra-ministros-do-stf-mas-marinho-fala-em-pertinencia",
+     "outlet": "O Tempo",
+     "date": "2027-01-02",
      "kind": "press_report"
     }
    ]
